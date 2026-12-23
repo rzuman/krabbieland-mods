@@ -1,0 +1,15 @@
+{
+  "name": "@krabbieland-mod/example-crystal-tower",
+  "version": "0.1.0",
+  "description": "Reference mod for Krabbieland: Crystal Tower + Crystal Cluster, behaviour scripted in Lua (scripts/crystaltower.lua) with a mod-declared interior room.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "bun scripts/validate.ts",
+    "scaffold": "bun scripts/scaffold.ts"
+  },
+  "krabbieland": {
+    "modId": "example-crystal-tower",
+    "compatVersion": 1
+  }
+}

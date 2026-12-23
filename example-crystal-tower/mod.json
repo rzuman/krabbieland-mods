@@ -1,0 +1,23 @@
+{
+  "id": "example-crystal-tower",
+  "name": "Example: Crystal Tower",
+  "author": "Krabbieland Team",
+  "version": "0.2.0",
+  "compatVersion": 2,
+  "thumbnail": "thumbnail.webp",
+  "rooms": [
+    {
+      "id": "crystal-cavern",
+      "nameLocaleKey": "mod:example-crystal-tower/crystal-cavern:name",
+      "size": 10,
+      "spawn": { "x": -8, "y": 0.5, "z": -8 },
+      "lighting": {
+        "preset": "interior_warm",
+        "ambientIntensity": 0.8
+      },
+      "detailOverrides": {
+        "outdoorEnabled": false
+      }
+    }
+  ]
+}

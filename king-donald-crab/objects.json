@@ -1,0 +1,99 @@
+{
+  "models": [
+    {
+      "id": "sandcastle",
+      "path": "models/sandcastle.glb",
+      "castShadow": true,
+      "receiveShadow": true
+    },
+    {
+      "id": "ornate-gate",
+      "path": "models/ornate-gate.glb",
+      "castShadow": true
+    },
+    {
+      "id": "smartphone",
+      "path": "models/smartphone.glb",
+      "castShadow": true
+    },
+    {
+      "id": "king-crab",
+      "path": "models/king-crab.glb",
+      "baseScale": 2
+    }
+  ],
+  "objects": [
+    {
+      "id": "sandcastle",
+      "name": "game:mod.king-donald-crab/objects.sandcastle.name",
+      "emoji": "\ud83c\udff0",
+      "description": "game:mod.king-donald-crab/objects.sandcastle.description",
+      "category": "decoration",
+      "isPlaceable": true,
+      "modelId": "mod:king-donald-crab/sandcastle",
+      "baseWeight": 0,
+      "defaultIdleDuration": 0,
+      "colliderSize": [16, 14, 16],
+      "colliderOffset": [0, 7, 0],
+      "collider": {
+        "type": "convexHull",
+        "modelId": "mod:king-donald-crab/sandcastle"
+      },
+      "imagePath": "images/sandcastle.webp"
+    },
+    {
+      "id": "goldengate",
+      "name": "game:mod.king-donald-crab/objects.goldengate.name",
+      "emoji": "\u2728",
+      "description": "game:mod.king-donald-crab/objects.goldengate.description",
+      "category": "decoration",
+      "isPlaceable": true,
+      "modelId": "mod:king-donald-crab/ornate-gate",
+      "baseWeight": 0,
+      "defaultIdleDuration": 0,
+      "modelScale": 2.7,
+      "modelPosition": [0, 2.52495, 0],
+      "colliderSize": [2.7, 3.75, 0.6],
+      "colliderOffset": [0, 3.75, 0],
+      "collider": {
+        "type": "convexHull",
+        "modelId": "mod:king-donald-crab/ornate-gate",
+        "scale": 2.7,
+        "position": [0, 2.52495, 0]
+      },
+      "imagePath": "images/goldengate.webp"
+    },
+    {
+      "id": "smartphone",
+      "name": "game:mod.king-donald-crab/objects.smartphone.name",
+      "emoji": "\ud83d\udcf1",
+      "description": "game:mod.king-donald-crab/objects.smartphone.description",
+      "category": "decoration",
+      "isPlaceable": true,
+      "modelId": "mod:king-donald-crab/smartphone",
+      "baseWeight": 0,
+      "defaultIdleDuration": 0,
+      "modelScale": 1.0,
+      "modelTilt": [-1.5707963267948966, 0, 0],
+      "modelPosition": [0, 2.152, 0],
+      "colliderSize": [1, 0.15, 2.15],
+      "colliderOffset": [0, 0.15, 0],
+      "collider": {
+        "type": "convexHull",
+        "modelId": "mod:king-donald-crab/smartphone",
+        "scale": 1.0,
+        "tilt": [-1.5707963267948966, 0, 0],
+        "position": [0, 2.152, 0]
+      },
+      "click": "open-instacrab-feed",
+      "overlay": {
+        "texture": "images/fake-news-instacrab.webp",
+        "width": 1.712,
+        "height": 3.1,
+        "position": [0, 1.706, -0.098],
+        "rotation": [0, 3.141592653589793, 0]
+      },
+      "imagePath": "images/smartphone.webp"
+    }
+  ]
+}

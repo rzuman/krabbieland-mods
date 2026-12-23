@@ -1,0 +1,18 @@
+{
+  "mod": {
+    "snail-market/market": {
+      "arrived": "🐌 Selma's Snail Market has arrived! Rare goods today only.",
+      "packedUp": "🐌 Selma packed up her stall. See you next week!",
+      "refusals": {
+        "closed": "The snail market is closed right now.",
+        "soldOut": "Sold out! Someone was quicker.",
+        "limit": "Selma sells at most 2 goods per crabbie per market day.",
+        "alreadyOwned": "Your crabbie already has this keepsake.",
+        "noShell": "Shell finery only goes on a shell your crabbie owns.",
+        "noKelp": "Not enough kelp.",
+        "alreadyWorn": "Your shell already wears this.",
+        "notPossessed": "Become a crabbie first to buy something."
+      }
+    }
+  }
+}

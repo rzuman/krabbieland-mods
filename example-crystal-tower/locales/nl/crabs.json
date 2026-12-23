@@ -1,0 +1,11 @@
+{
+  "mod": {
+    "example-crystal-tower/mage-crab": {
+      "name": "Kristal-Magiër",
+      "personality": {
+        "description": "Een stille krab die de kristallen verzorgt en luistert naar wat de schelpen niet hardop zeggen.",
+        "perspective": "De toren onthoudt wat de markt vergeet."
+      }
+    }
+  }
+}

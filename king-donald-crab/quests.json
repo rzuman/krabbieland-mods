@@ -1,0 +1,49 @@
+{
+  "quests": [
+    {
+      "id": "premium-sand-empire",
+      "category": "main",
+      "title": "game:mod.king-donald-crab/quests.premiumSandEmpire.title",
+      "description": "game:mod.king-donald-crab/quests.premiumSandEmpire.description",
+      "assigned": "marketeer",
+      "objectives": [
+        {
+          "type": "interact_with_object",
+          "description": "game:mod.king-donald-crab/quests.premiumSandEmpire.objectives.step1",
+          "target": 1,
+          "dialog": "game:mod.king-donald-crab/quests.premiumSandEmpire.dialog.step1",
+          "targetObjectType": "store"
+        },
+        {
+          "type": "interact_with_object",
+          "description": "game:mod.king-donald-crab/quests.premiumSandEmpire.objectives.step2",
+          "target": 1,
+          "dialog": [
+            "game:mod.king-donald-crab/quests.premiumSandEmpire.dialog.step2page1",
+            "game:mod.king-donald-crab/quests.premiumSandEmpire.dialog.step2page2",
+            "game:mod.king-donald-crab/quests.premiumSandEmpire.dialog.step2page3"
+          ],
+          "targetObjectType": "sandcastle"
+        },
+        {
+          "type": "interact_with_object",
+          "description": "game:mod.king-donald-crab/quests.premiumSandEmpire.objectives.step3",
+          "target": 1,
+          "dialog": "game:mod.king-donald-crab/quests.premiumSandEmpire.dialog.step3",
+          "targetObjectType": "store"
+        }
+      ],
+      "reward": {
+        "kelp": 180,
+        "happinessBoost": 7,
+        "unlock": {
+          "quests": [
+            "brand_expansion"
+          ]
+        }
+      },
+      "weight": 5,
+      "requiresSequentialCompletion": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "instances": [
+    {
+      "id": "restaurant-1",
+      "type": "restaurant",
+      "position": {
+        "x": -18.190623912866577,
+        "y": 0.5331265620724276,
+        "z": -24.011798353763872
+      },
+      "interactionRadius": 4.0,
+      "interactionDelay": 4.0,
+      "data": {
+        "owner": "mrKrabs",
+        "capacity": 5,
+        "payRate": 150
+      }
+    }
+  ]
+}

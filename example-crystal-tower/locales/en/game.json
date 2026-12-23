@@ -1,0 +1,25 @@
+{
+  "objects": {
+    "crystaltower": {
+      "tooltip": "Crystal Tower"
+    },
+    "crystalcluster_pearl": {
+      "tooltip": "Pearl Shrine"
+    },
+    "crystalcluster_stress": {
+      "tooltip": "Stress Cairn"
+    },
+    "crystalcluster_hope": {
+      "tooltip": "Hope Beacon"
+    },
+    "crystalcluster_wish": {
+      "tooltip": "Wishing Stone"
+    }
+  },
+  "jobs": {
+    "mage": {
+      "role": "Crystal Mage",
+      "title": "Keeper of the Crystal Tower"
+    }
+  }
+}

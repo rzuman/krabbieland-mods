@@ -1,0 +1,25 @@
+{
+  "objects": {
+    "crystaltower": {
+      "tooltip": "Kristallen Toren"
+    },
+    "crystalcluster_pearl": {
+      "tooltip": "Parel-altaar"
+    },
+    "crystalcluster_stress": {
+      "tooltip": "Rust-cairn"
+    },
+    "crystalcluster_hope": {
+      "tooltip": "Hoop-baken"
+    },
+    "crystalcluster_wish": {
+      "tooltip": "Wens-steen"
+    }
+  },
+  "jobs": {
+    "mage": {
+      "role": "Kristal-Magiër",
+      "title": "Bewaker van de Kristallen Toren"
+    }
+  }
+}

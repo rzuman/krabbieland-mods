@@ -1,0 +1,56 @@
+{
+  "characters": [
+    {
+      "id": "mage-crab",
+      "emoji": "🧙",
+      "color": "#8E5BF7",
+      "gender": "neutral",
+      "size": "medium",
+      "activeModel": "default",
+      "models": [{ "name": "default", "modelId": "wise-old-crab" }],
+      "jobId": "mage",
+      "savings": 350,
+      "baseHappiness": 70,
+      "happinessFactor": 0.9,
+      "baseHungerRate": 0.4,
+      "burnoutSusceptible": false,
+      "happinessPreferences": [
+        {
+          "thing": "spiritual_growth",
+          "happinessChange": 8,
+          "description": "Meditating near the crystal tower renews the mage's focus."
+        }
+      ],
+      "aiBehavior": {
+        "decisionSpeed": 4,
+        "observationTime": 5,
+        "riskTolerance": 0.3,
+        "impulsiveness": 0.2,
+        "housingPriority": 0.4,
+        "savingPatience": 60,
+        "workMotivation": 0.6,
+        "purchaseProbability": 0.15,
+        "maxOwnedHouses": 1,
+        "minSavingsForPurchase": 800,
+        "minHappinessForPurchase": 65,
+        "insuranceAwareness": 0.4,
+        "riskAverse": true,
+        "willBuyTenantInsurance": false,
+        "willBuyLandlordInsurance": false,
+        "preferredCoverageTier": "standard"
+      },
+      "physics": {
+        "moveSpeed": 1.3,
+        "jumpVelocity": 3.8,
+        "height": 0.4,
+        "personalSpace": 1.4,
+        "size": 34
+      },
+      "advice": [
+        "The crystals remember more than any deed.",
+        "A shell chosen in haste is a shell soon regretted.",
+        "Stillness is a form of shelter, too."
+      ]
+    }
+  ]
+}

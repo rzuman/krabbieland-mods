@@ -1,0 +1,21 @@
+{
+  "events": {
+    "crystaltower": {
+      "touched": "De Kristallen Toren zoemt — je voelt je 10 kelp rijker.",
+      "windfall": "De Kristallen Toren barst van het licht! 30 kelp en een golf hoop spoelen over het eiland."
+    },
+    "crystalcluster_pearl": {
+      "offering": "Het Parel-altaar zucht en laat een parel in het zand achter."
+    },
+    "crystalcluster_stress": {
+      "exhale": "Je schouders zakken. De Rust-cairn drinkt je zorgen op."
+    },
+    "crystalcluster_hope": {
+      "beacon": "Het Hoop-baken flikkert — het hele eiland voelt het."
+    },
+    "crystalcluster_wish": {
+      "windfall": "De Wens-steen klinkt. 15 kelp belanden in je zak.",
+      "welcome": "De Wens-steen glinstert als je arriveert — doe een wens."
+    }
+  }
+}

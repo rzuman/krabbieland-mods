@@ -1,0 +1,112 @@
+{
+  "models": [
+    {
+      "id": "crystal-tower",
+      "path": "models/crystal-tower.glb"
+    },
+    {
+      "id": "crystal-cluster",
+      "path": "models/crystal-cluster.glb"
+    }
+  ],
+  "objects": [
+    {
+      "id": "crystaltower",
+      "name": "Crystal Tower",
+      "emoji": "💎",
+      "description": "The heart of the shrine. Behaviour lives in scripts/crystaltower.lua.",
+      "category": "decoration",
+      "modelId": "mod:example-crystal-tower/crystal-tower",
+      "baseWeight": 1.4,
+      "defaultIdleDuration": 8,
+      "modelScale": 0.6,
+      "modelPosition": [0, 1.57, 0],
+      "colliderSize": [1.6, 1.5, 1.7],
+      "colliderOffset": [0, 1.5, 0],
+      "entersRoom": "mod:example-crystal-tower/crystal-cavern"
+    },
+    {
+      "id": "crystalcluster_pearl",
+      "name": "Pearl Shrine",
+      "emoji": "🦪",
+      "description": "A cluster watched over by a pearl spirit.",
+      "category": "decoration",
+      "modelId": "mod:example-crystal-tower/crystal-cluster",
+      "baseWeight": 0.8,
+      "defaultIdleDuration": 4,
+      "modelScale": 0.25,
+      "modelPosition": [0, 0.59, 0],
+      "colliderSize": [0.5, 0.5, 0.5],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "crystalcluster_stress",
+      "name": "Stress Cairn",
+      "emoji": "😌",
+      "description": "A still cluster that drinks anxiety.",
+      "category": "decoration",
+      "modelId": "mod:example-crystal-tower/crystal-cluster",
+      "baseWeight": 0.7,
+      "defaultIdleDuration": 4,
+      "modelScale": 0.25,
+      "modelPosition": [0, 0.59, 0],
+      "colliderSize": [0.5, 0.5, 0.5],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "crystalcluster_hope",
+      "name": "Hope Beacon",
+      "emoji": "🕯️",
+      "description": "A cluster lit from within.",
+      "category": "decoration",
+      "modelId": "mod:example-crystal-tower/crystal-cluster",
+      "baseWeight": 0.6,
+      "defaultIdleDuration": 3,
+      "modelScale": 0.25,
+      "modelPosition": [0, 0.59, 0],
+      "colliderSize": [0.5, 0.5, 0.5],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "crystalcluster_wish",
+      "name": "Wishing Stone",
+      "emoji": "🪙",
+      "description": "A cluster that whispers about lost coins.",
+      "category": "decoration",
+      "modelId": "mod:example-crystal-tower/crystal-cluster",
+      "baseWeight": 0.5,
+      "defaultIdleDuration": 2,
+      "modelScale": 0.25,
+      "modelPosition": [0, 0.59, 0],
+      "colliderSize": [0.5, 0.5, 0.5],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "maze_wall",
+      "name": "Cavern Wall",
+      "emoji": "🧱",
+      "description": "Rough stone wall panel dividing the cavern interior. Per-instance dimensions come from data.size.",
+      "category": "structure",
+      "primitive": {
+        "kind": "box",
+        "color": "#5c4a35",
+        "roughness": 0.85,
+        "size": { "width": 2, "height": 3, "depth": 0.3 }
+      }
+    }
+  ],
+  "crabActions": [
+    {
+      "id": "meditate-at-cairn",
+      "targetType": "crystalcluster_stress",
+      "advertises": { "Stress": 35, "SelfActualization": 5 },
+      "requires": { "need": "Stress", "minUrgency": 0.4 },
+      "durationSeconds": 4,
+      "cooldownSeconds": 300,
+      "onArrive": [
+        { "kind": "recoverStress", "amount": 10 },
+        { "kind": "addEmoji", "emoji": "😌" }
+      ]
+    }
+  ]
+}

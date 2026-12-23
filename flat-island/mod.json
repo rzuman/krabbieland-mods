@@ -1,0 +1,29 @@
+{
+  "id": "flat-island",
+  "name": "Flat Island",
+  "author": "Krabbieland Team",
+  "version": "0.1.0",
+  "compatVersion": 2,
+  "thumbnail": "thumbnail.webp",
+  "rooms": [
+    {
+      "id": "island-cove",
+      "nameLocaleKey": "mod:flat-island/island-cove:name",
+      "size": 20,
+      "spawn": { "x": 0, "y": 1.2, "z": 0 },
+      "lighting": {
+        "preset": "daylight",
+        "ambientIntensity": 1.1,
+        "directionalIntensity": 1.0
+      },
+      "detailOverrides": {
+        "outdoorEnabled": true,
+        "npcsEnabled": false,
+        "pickupsEnabled": true,
+        "gameObjectsEnabled": true
+      },
+      "interiorChrome": false,
+      "renderOnWorldMap": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mod": {
+    "example-crystal-tower/mage-crab": {
+      "name": "Crystal Mage",
+      "personality": {
+        "description": "A quiet crab who tends the crystals and listens to what the shells will not say aloud.",
+        "perspective": "The tower knows what the market forgets."
+      }
+    }
+  }
+}

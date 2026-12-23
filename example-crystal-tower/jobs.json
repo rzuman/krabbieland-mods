@@ -1,0 +1,11 @@
+{
+  "jobs": [
+    {
+      "id": "mage",
+      "roleLocaleKey": "game:jobs.mage.role",
+      "titleLocaleKey": "game:jobs.mage.title",
+      "income": 1800,
+      "workplace": "mod:example-crystal-tower/crystaltower"
+    }
+  ]
+}

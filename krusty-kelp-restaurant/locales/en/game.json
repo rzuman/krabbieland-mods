@@ -1,0 +1,100 @@
+{
+  "mod": {
+    "krusty-kelp-restaurant/menu": {
+      "title": "Krusty Kelp Restaurant",
+      "subtitle": "Delicious food and drinks for hungry crabbies!",
+      "categories": {
+        "food": "Food",
+        "drinks": "Drinks",
+        "desserts": "Desserts",
+        "specials": "Specials"
+      },
+      "items": {
+        "kelpBurger": {
+          "name": "Krusty Kelp Burger",
+          "description": "The signature burger that made us famous! Fresh kelp patty with secret sauce."
+        },
+        "coralFries": {
+          "name": "Coral Fries",
+          "description": "Crispy fried coral sticks, seasoned with sea salt."
+        },
+        "seaweedSalad": {
+          "name": "Seaweed Salad",
+          "description": "Fresh mixed seaweed with ocean vinaigrette. A healthy choice!"
+        },
+        "krustyCombo": {
+          "name": "Krusty Combo Meal",
+          "description": "Kelp Burger, Coral Fries, and a drink of your choice. Best value!"
+        },
+        "planktonSliders": {
+          "name": "Mini Plankton Sliders",
+          "description": "Three mini burgers made with plankton protein. Perfect for snacking."
+        },
+        "barnacleNuggets": {
+          "name": "Barnacle Nuggets",
+          "description": "Crispy breaded barnacles served with kelp dipping sauce."
+        },
+        "kelpShake": {
+          "name": "Kelp Shake",
+          "description": "Thick and creamy kelp milkshake. Choice of vanilla, chocolate, or strawberry kelp."
+        },
+        "coralCola": {
+          "name": "Coral Cola",
+          "description": "Fizzy coral-flavored soda. Refreshing and sweet!"
+        },
+        "seaweedTea": {
+          "name": "Seaweed Green Tea",
+          "description": "Calming green tea infused with fresh seaweed. Perfect for relaxation."
+        },
+        "bubbleJuice": {
+          "name": "Bubble Kelp Juice",
+          "description": "Sweet kelp juice with popping bubble pearls."
+        },
+        "oceanWater": {
+          "name": "Fresh Ocean Water",
+          "description": "Pure filtered ocean water. Free refills!"
+        },
+        "kelpIceCream": {
+          "name": "Kelp Ice Cream",
+          "description": "Creamy ice cream made from the finest kelp. A cold treat on a hot day."
+        },
+        "coralCake": {
+          "name": "Coral Cake Slice",
+          "description": "Moist cake layered with sweet coral frosting."
+        },
+        "seashellCookie": {
+          "name": "Seashell Cookie",
+          "description": "Crunchy cookie shaped like a seashell, with chocolate chips."
+        },
+        "pearlPie": {
+          "name": "Pearl Pie",
+          "description": "Decadent pie filled with sweet pearl cream."
+        },
+        "goldenKelpBurger": {
+          "name": "Golden Kelp Burger",
+          "description": "Legendary burger with golden kelp and premium toppings. The ultimate meal!"
+        },
+        "treasureChest": {
+          "name": "Treasure Chest Platter",
+          "description": "Mystery meal box with 3 random items from the menu. Could be anything!"
+        }
+      },
+      "yum": "{{emoji}} {{name}} — yum!",
+      "restocked": "Restocked the kitchen!",
+      "popular": "Popular",
+      "happinessBoost": "Happiness Boost",
+      "duration": "Duration",
+      "errors": {
+        "noCrab": "You must possess a crab to order food",
+        "notOnMenu": "Cannot order — menu item not found",
+        "outOfStock": "Cannot order — item is out of stock",
+        "notEnoughKelp": "Cannot order — not enough kelp",
+        "closed": "Cannot order — the restaurant is closed"
+      }
+    },
+    "krusty-kelp-restaurant/staff": {
+      "hired": "Got a job at Krusty Kelp Restaurant!",
+      "headingToRestock": "Heading to restaurant for restock shift..."
+    }
+  }
+}

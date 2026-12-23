@@ -1,0 +1,285 @@
+{
+  "instances": [
+    {
+      "id": "maze_wall-1",
+      "type": "maze_wall",
+      "position": {
+        "x": -2,
+        "y": 0,
+        "z": -4
+      },
+      "rotation": 0,
+      "data": {
+        "size": {
+          "width": 0.3,
+          "height": 3,
+          "depth": 4.3
+        }
+      }
+    },
+    {
+      "id": "maze_wall-2",
+      "type": "maze_wall",
+      "position": {
+        "x": 2,
+        "y": 0,
+        "z": -8
+      },
+      "rotation": 0,
+      "data": {
+        "size": {
+          "width": 0.3,
+          "height": 3,
+          "depth": 4.3
+        }
+      }
+    },
+    {
+      "id": "maze_wall-3",
+      "type": "maze_wall",
+      "position": {
+        "x": 2,
+        "y": 0,
+        "z": 4
+      },
+      "rotation": 0,
+      "data": {
+        "size": {
+          "width": 0.3,
+          "height": 3,
+          "depth": 4.3
+        }
+      }
+    },
+    {
+      "id": "maze_wall-4",
+      "type": "maze_wall",
+      "position": {
+        "x": 6,
+        "y": 0,
+        "z": -4
+      },
+      "rotation": 0,
+      "data": {
+        "size": {
+          "width": 0.3,
+          "height": 3,
+          "depth": 4.3
+        }
+      }
+    },
+    {
+      "id": "maze_wall-5",
+      "type": "maze_wall",
+      "position": {
+        "x": 6,
+        "y": 0,
+        "z": 8
+      },
+      "rotation": 0,
+      "data": {
+        "size": {
+          "width": 0.3,
+          "height": 3,
+          "depth": 4.3
+        }
+      }
+    },
+    {
+      "id": "maze_wall-6",
+      "type": "maze_wall",
+      "position": {
+        "x": -8,
+        "y": 0,
+        "z": -6
+      },
+      "rotation": 0,
+      "data": {
+        "size": {
+          "width": 4.3,
+          "height": 3,
+          "depth": 0.3
+        }
+      }
+    },
+    {
+      "id": "maze_wall-7",
+      "type": "maze_wall",
+      "position": {
+        "x": -4,
+        "y": 0,
+        "z": -6
+      },
+      "rotation": 0,
+      "data": {
+        "size": {
+          "width": 4.3,
+          "height": 3,
+          "depth": 0.3
+        }
+      }
+    },
+    {
+      "id": "maze_wall-8",
+      "type": "maze_wall",
+      "position": {
+        "x": -4,
+        "y": 0,
+        "z": -2
+      },
+      "rotation": 0,
+      "data": {
+        "size": {
+          "width": 4.3,
+          "height": 3,
+          "depth": 0.3
+        }
+      }
+    },
+    {
+      "id": "maze_wall-9",
+      "type": "maze_wall",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": -2
+      },
+      "rotation": 0,
+      "data": {
+        "size": {
+          "width": 4.3,
+          "height": 3,
+          "depth": 0.3
+        }
+      }
+    },
+    {
+      "id": "maze_wall-10",
+      "type": "maze_wall",
+      "position": {
+        "x": 4,
+        "y": 0,
+        "z": -2
+      },
+      "rotation": 0,
+      "data": {
+        "size": {
+          "width": 4.3,
+          "height": 3,
+          "depth": 0.3
+        }
+      }
+    },
+    {
+      "id": "maze_wall-11",
+      "type": "maze_wall",
+      "position": {
+        "x": -4,
+        "y": 0,
+        "z": 2
+      },
+      "rotation": 0,
+      "data": {
+        "size": {
+          "width": 4.3,
+          "height": 3,
+          "depth": 0.3
+        }
+      }
+    },
+    {
+      "id": "maze_wall-12",
+      "type": "maze_wall",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 2
+      },
+      "rotation": 0,
+      "data": {
+        "size": {
+          "width": 4.3,
+          "height": 3,
+          "depth": 0.3
+        }
+      }
+    },
+    {
+      "id": "maze_wall-13",
+      "type": "maze_wall",
+      "position": {
+        "x": 4,
+        "y": 0,
+        "z": 2
+      },
+      "rotation": 0,
+      "data": {
+        "size": {
+          "width": 4.3,
+          "height": 3,
+          "depth": 0.3
+        }
+      }
+    },
+    {
+      "id": "maze_wall-14",
+      "type": "maze_wall",
+      "position": {
+        "x": 8,
+        "y": 0,
+        "z": 2
+      },
+      "rotation": 0,
+      "data": {
+        "size": {
+          "width": 4.3,
+          "height": 3,
+          "depth": 0.3
+        }
+      }
+    },
+    {
+      "id": "maze_wall-15",
+      "type": "maze_wall",
+      "position": {
+        "x": -8,
+        "y": 0,
+        "z": 6
+      },
+      "rotation": 0,
+      "data": {
+        "size": {
+          "width": 4.3,
+          "height": 3,
+          "depth": 0.3
+        }
+      }
+    },
+    {
+      "id": "maze_wall-16",
+      "type": "maze_wall",
+      "position": {
+        "x": -4,
+        "y": 0,
+        "z": 6
+      },
+      "rotation": 0,
+      "data": {
+        "size": {
+          "width": 4.3,
+          "height": 3,
+          "depth": 0.3
+        }
+      }
+    },
+    {
+      "id": "exit_portal-1",
+      "type": "exit_portal",
+      "position": {
+        "x": 8,
+        "y": 0.5,
+        "z": 8
+      }
+    }
+  ]
+}

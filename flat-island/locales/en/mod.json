@@ -1,0 +1,261 @@
+{
+  "flat-island": {
+    "name": "Flat Island",
+    "description": "A shiny shell lies somewhere deep under the water. Some say it leads somewhere. More info coming soon."
+  },
+  "flat-island/island-cove": {
+    "name": "This can be your island"
+  },
+  "flat-island/objects/legacy-crab-hat": {
+    "name": "Hat Crab statue",
+    "description": "The builder crab that started as a hat."
+  },
+  "flat-island/objects/legacy-crab-no-shell": {
+    "name": "Naked Crab statue",
+    "description": "A stone likeness of the classic shell-less crab."
+  },
+  "flat-island/objects/legacy-crab-no-shell-realistic": {
+    "name": "Realistic Naked Crab statue",
+    "description": "The naked crab wearing the retired \"realistic\" body texture — the fallback that used to skin every unpainted crab in the base game."
+  },
+  "flat-island/objects/legacy-crab-no-shell-test": {
+    "name": "UV-Test Naked Crab statue",
+    "description": "The naked crab wearing the retired UV-grid debug texture — an artist tool that used to help lay out new paint jobs."
+  },
+  "flat-island/objects/legacy-crab-robot": {
+    "name": "Robot Crab statue",
+    "description": "A rusting cyber-crab from a bygone update."
+  },
+  "flat-island/objects/legacy-crab-with-shell": {
+    "name": "Shelled Crab statue",
+    "description": "A stone likeness of the classic shell-wearing crab."
+  },
+  "flat-island/objects/legacy-crab-worldskills": {
+    "name": "WorldSkills Crab statue",
+    "description": "A retired competition-grade crab statue."
+  },
+  "flat-island/objects/legacy-crabsky": {
+    "name": "Sky Crab statue",
+    "description": "A stylised crab from the early art tests."
+  },
+  "flat-island/objects/legacy-krabbel": {
+    "name": "Krabbel statue",
+    "description": "The original protagonist, before he got a wardrobe."
+  },
+  "flat-island/objects/legacy-mr-crabs": {
+    "name": "Mr. Crabs statue",
+    "description": "A weathered statue of the great Mr. Crabs, retired from active service."
+  },
+  "flat-island/objects/legacy-pearl-shell-05-conch": {
+    "name": "Old Pearl Conch Shell",
+    "description": "A pearl-lined conch from the original set."
+  },
+  "flat-island/objects/legacy-plushie-hermit-crab": {
+    "name": "Plushie Crab statue",
+    "description": "A soft-toy crab immortalised in stone."
+  },
+  "flat-island/objects/legacy-senior-snippy": {
+    "name": "Senior Snippy statue",
+    "description": "The mayor emeritus, chiselled in state."
+  },
+  "flat-island/objects/legacy-shell-04-snail": {
+    "name": "Old Snail Shell",
+    "description": "A weathered snail shell from the earliest builds."
+  },
+  "flat-island/objects/legacy-shell-06-limpet": {
+    "name": "Old Limpet Shell",
+    "description": "A limpet shell from a bygone build."
+  },
+  "flat-island/objects/legacy-tropical-shell-05-stramonita": {
+    "name": "Old Stramonita Shell",
+    "description": "A retired murex predecessor."
+  },
+  "flat-island/objects/legacy-tropical-shell-06-grinning-tun": {
+    "name": "Old Grinning Tun Shell",
+    "description": "A pre-Trellis tun shell."
+  },
+  "flat-island/objects/trash-building-cones-fishing-net-polya": {
+    "name": "Trash Cone",
+    "description": "A tapered piece of beach debris — good for corners and caps."
+  },
+  "flat-island/objects/trash-building-cones-mask-surgical": {
+    "name": "Trash Cone",
+    "description": "A tapered piece of beach debris — good for corners and caps."
+  },
+  "flat-island/objects/trash-building-cubes-barrel-fuel-gas": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-cubes-barrel-rusty": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-cubes-barrel-rusty-oil": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-cubes-can-tin-4": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-cubes-can-tin-lowpoly": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-cubes-can-tin-trash": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-cubes-chips-tube": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-cubes-coffee-tin-cigbutts": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-cubes-container-lowpoly": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-cubes-cup-coffee-starbucks-xmas": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-cubes-cup-paper-mcd": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-cubes-cup-styrofoam": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-cubes-milk-carton-tiny": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-cubes-rubber-duck-classic": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-cubes-rubber-duck-tiny": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-cubes-shoe-old-converse": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-cubes-shoe-old-leather": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-cubes-tire-old-lowpoly": {
+    "name": "Trash Block",
+    "description": "A cuboid chunk of wash-ashore junk — stackable as a wall or column."
+  },
+  "flat-island/objects/trash-building-panels-condom-wrapper": {
+    "name": "Trash Panel",
+    "description": "A flat, sheet-like piece of litter — reads as a wall or sign."
+  },
+  "flat-island/objects/trash-building-panels-driftwood-beachwood": {
+    "name": "Trash Panel",
+    "description": "A flat, sheet-like piece of litter — reads as a wall or sign."
+  },
+  "flat-island/objects/trash-building-panels-driftwood-carving-lowpoly": {
+    "name": "Trash Panel",
+    "description": "A flat, sheet-like piece of litter — reads as a wall or sign."
+  },
+  "flat-island/objects/trash-building-panels-message-in-bottle-lowpoly": {
+    "name": "Trash Panel",
+    "description": "A flat, sheet-like piece of litter — reads as a wall or sign."
+  },
+  "flat-island/objects/trash-building-panels-message-in-bottle-mini": {
+    "name": "Trash Panel",
+    "description": "A flat, sheet-like piece of litter — reads as a wall or sign."
+  },
+  "flat-island/objects/trash-building-rods-battery-aa": {
+    "name": "Trash Rod",
+    "description": "A tall cylindrical piece — bottle, battery, or post."
+  },
+  "flat-island/objects/trash-building-rods-bottle-beer-dusty": {
+    "name": "Trash Rod",
+    "description": "A tall cylindrical piece — bottle, battery, or post."
+  },
+  "flat-island/objects/trash-building-rods-bottle-plastic-dirty": {
+    "name": "Trash Rod",
+    "description": "A tall cylindrical piece — bottle, battery, or post."
+  },
+  "flat-island/objects/trash-building-rods-bottle-wine": {
+    "name": "Trash Rod",
+    "description": "A tall cylindrical piece — bottle, battery, or post."
+  },
+  "flat-island/objects/trash-building-rods-bottle-wine-lowpoly": {
+    "name": "Trash Rod",
+    "description": "A tall cylindrical piece — bottle, battery, or post."
+  },
+  "flat-island/objects/trash-building-rods-lighter-basic": {
+    "name": "Trash Rod",
+    "description": "A tall cylindrical piece — bottle, battery, or post."
+  },
+  "flat-island/objects/trash-building-rods-toothbrush-a": {
+    "name": "Trash Rod",
+    "description": "A tall cylindrical piece — bottle, battery, or post."
+  },
+  "flat-island/objects/trash-building-slabs-ashtray": {
+    "name": "Trash Slab",
+    "description": "A flat squarish piece — floor tile or platform."
+  },
+  "flat-island/objects/trash-building-slabs-ashtray-used": {
+    "name": "Trash Slab",
+    "description": "A flat squarish piece — floor tile or platform."
+  },
+  "flat-island/objects/trash-building-slabs-can-crushed": {
+    "name": "Trash Slab",
+    "description": "A flat squarish piece — floor tile or platform."
+  },
+  "flat-island/objects/trash-building-slabs-can-tin-rusty": {
+    "name": "Trash Slab",
+    "description": "A flat squarish piece — floor tile or platform."
+  },
+  "flat-island/objects/trash-building-slabs-driftwood-log": {
+    "name": "Trash Slab",
+    "description": "A flat squarish piece — floor tile or platform."
+  },
+  "flat-island/objects/trash-building-slabs-wrapper-candy-a": {
+    "name": "Trash Slab",
+    "description": "A flat squarish piece — floor tile or platform."
+  },
+  "flat-island/objects/trash-building-slabs-wrapper-chamomile": {
+    "name": "Trash Slab",
+    "description": "A flat squarish piece — floor tile or platform."
+  },
+  "flat-island/objects/trash-building-slabs-wrapper-chocolate": {
+    "name": "Trash Slab",
+    "description": "A flat squarish piece — floor tile or platform."
+  },
+  "flat-island/objects/trash-building-tunnel-chips-tube-open": {
+    "name": "Trash Tunnel",
+    "description": "An open-ended tube — crawl-through or vent."
+  },
+  "flat-island/objects/trash-building-walls-chip-bag-lowpoly": {
+    "name": "Trash Wall",
+    "description": "A large flat piece hand-picked as a wall section."
+  },
+  "flat-island/objects/trash-building-walls-shoe-worn-leather": {
+    "name": "Trash Wall",
+    "description": "A large flat piece hand-picked as a wall section."
+  },
+  "flat-island/objects/trash-building-walls-tire-dirt-old": {
+    "name": "Trash Wall",
+    "description": "A large flat piece hand-picked as a wall section."
+  },
+  "flat-island/objects/trash-building-walls-tire-old-dirty": {
+    "name": "Trash Wall",
+    "description": "A large flat piece hand-picked as a wall section."
+  },
+  "flat-island/objects/trash-building-walls-tire-old-rusty": {
+    "name": "Trash Wall",
+    "description": "A large flat piece hand-picked as a wall section."
+  }
+}

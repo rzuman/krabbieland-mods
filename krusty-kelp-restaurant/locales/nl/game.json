@@ -1,0 +1,100 @@
+{
+  "mod": {
+    "krusty-kelp-restaurant/menu": {
+      "title": "Krusty Kelp Restaurant",
+      "subtitle": "Heerlijk eten en drinken voor hongerige krabbies!",
+      "categories": {
+        "food": "Eten",
+        "drinks": "Drinken",
+        "desserts": "Desserts",
+        "specials": "Specials"
+      },
+      "items": {
+        "kelpBurger": {
+          "name": "Krusty Kelpburger",
+          "description": "De beroemde burger van het huis! Verse kelpburger met geheime saus."
+        },
+        "coralFries": {
+          "name": "Koraalfriet",
+          "description": "Knapperige gefrituurde koraalstaafjes met zeezout."
+        },
+        "seaweedSalad": {
+          "name": "Zeewiersalade",
+          "description": "Vers gemengd zeewier met oceaandressing. Een gezonde keuze!"
+        },
+        "krustyCombo": {
+          "name": "Krusty Combomenu",
+          "description": "Kelpburger, koraalfriet en een drankje naar keuze. Beste deal!"
+        },
+        "planktonSliders": {
+          "name": "Mini-planktonburgers",
+          "description": "Drie mini-burgers van planktoneiwit. Lekker als tussendoortje."
+        },
+        "barnacleNuggets": {
+          "name": "Zeepokkennuggets",
+          "description": "Knapperige gepaneerde zeepokken met kelpdipsaus."
+        },
+        "kelpShake": {
+          "name": "Kelpshake",
+          "description": "Dikke, romige kelpmilkshake. Vanille, chocola of aardbei."
+        },
+        "coralCola": {
+          "name": "Koraalcola",
+          "description": "Bruisende frisdrank met koraalsmaak. Fris en zoet!"
+        },
+        "seaweedTea": {
+          "name": "Groene zeewierthee",
+          "description": "Rustgevende groene thee met vers zeewier. Fijn om even tot rust te komen."
+        },
+        "bubbleJuice": {
+          "name": "Bubbel-kelpsap",
+          "description": "Zoet kelpsap met knallende bubbelparels."
+        },
+        "oceanWater": {
+          "name": "Vers oceaanwater",
+          "description": "Puur gefilterd oceaanwater. Gratis bijvullen!"
+        },
+        "kelpIceCream": {
+          "name": "Kelpijs",
+          "description": "Romig ijs van de beste kelp. Lekker koel op een warme dag."
+        },
+        "coralCake": {
+          "name": "Plak koraaltaart",
+          "description": "Smeuïge taart met zoete koraalglazuur."
+        },
+        "seashellCookie": {
+          "name": "Schelpkoekje",
+          "description": "Knapperig koekje in de vorm van een schelp, met chocoladestukjes."
+        },
+        "pearlPie": {
+          "name": "Parelpastei",
+          "description": "Rijke taart gevuld met zoete parelroom."
+        },
+        "goldenKelpBurger": {
+          "name": "Gouden Kelpburger",
+          "description": "Legendarische burger met gouden kelp en de beste toppings. De ultieme maaltijd!"
+        },
+        "treasureChest": {
+          "name": "Schatkistschotel",
+          "description": "Verrassingsbox met 3 willekeurige gerechten van de kaart. Het kan alles zijn!"
+        }
+      },
+      "yum": "{{emoji}} {{name}} — smullen!",
+      "restocked": "Keuken weer aangevuld!",
+      "popular": "Populair",
+      "happinessBoost": "Geluk Boost",
+      "duration": "Duur",
+      "errors": {
+        "noCrab": "Je moet een krab bezitten om eten te bestellen",
+        "notOnMenu": "Kan niet bestellen — item staat niet op het menu",
+        "outOfStock": "Kan niet bestellen — uitverkocht",
+        "notEnoughKelp": "Kan niet bestellen — niet genoeg kelp",
+        "closed": "Kan niet bestellen — het restaurant is gesloten"
+      }
+    },
+    "krusty-kelp-restaurant/staff": {
+      "hired": "Ik heb een baan bij Krusty Kelp Restaurant!",
+      "headingToRestock": "Op weg naar het restaurant voor een bevoorradingsdienst..."
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "posts": [
+    {
+      "id": "donald-97-percent",
+      "category": "propaganda",
+      "author": "Donald Schaar",
+      "authorAvatar": "/images/objects/smartphones/avatars/donald.png",
+      "verified": true,
+      "imageSrc": "/images/objects/smartphones/fake-news-instacrab.png",
+      "caption": "game:mod.king-donald-crab/instacrab.posts.donald97.caption",
+      "hashtags": ["Krabbieland", "Schaar", "Trots"],
+      "likes": 4872,
+      "comments": 256,
+      "hoursAgo": 2
+    },
+    {
+      "id": "oma-klauwier-tea",
+      "category": "lifestyle",
+      "author": "Oma Klauwier",
+      "authorAvatar": "/images/objects/smartphones/avatars/oma.png",
+      "verified": false,
+      "imageSrc": "/images/objects/smartphones/fake-news-instacrab.png",
+      "caption": "game:mod.king-donald-crab/instacrab.posts.omaTea.caption",
+      "hashtags": ["SlowLiving", "ShellTea", "Wijsheid"],
+      "likes": 312,
+      "comments": 41,
+      "hoursAgo": 6
+    },
+    {
+      "id": "rental-crisis-denial",
+      "category": "housing",
+      "author": "Krabbieland Property Daily",
+      "authorAvatar": "/images/objects/smartphones/avatars/property.png",
+      "verified": true,
+      "imageSrc": "/images/objects/smartphones/fake-news-instacrab.png",
+      "caption": "game:mod.king-donald-crab/instacrab.posts.rentalCrisis.caption",
+      "hashtags": ["HousingMarket", "GoedeTijden", "Investeer"],
+      "likes": 89,
+      "comments": 412,
+      "hoursAgo": 18
+    },
+    {
+      "id": "hubertjan-vault-flex",
+      "category": "celebrity",
+      "author": "Hubert-Jan Klauwhart",
+      "authorAvatar": "/images/objects/smartphones/avatars/hubertjan.png",
+      "verified": true,
+      "imageSrc": "/images/objects/smartphones/fake-news-instacrab.png",
+      "caption": "game:mod.king-donald-crab/instacrab.posts.hubertJanVault.caption",
+      "hashtags": ["Vault", "Schelpen", "Rijk"],
+      "likes": 2103,
+      "comments": 88,
+      "hoursAgo": 23
+    },
+    {
+      "id": "seagull-conspiracy",
+      "category": "conspiracy",
+      "author": "KrabTruth",
+      "authorAvatar": "/images/objects/smartphones/avatars/krabtruth.png",
+      "verified": false,
+      "imageSrc": "/images/objects/smartphones/fake-news-instacrab.png",
+      "caption": "game:mod.king-donald-crab/instacrab.posts.seagullConspiracy.caption",
+      "hashtags": ["OpenJeOgen", "Meeuwen", "NietToevallig"],
+      "likes": 678,
+      "comments": 1204,
+      "hoursAgo": 31
+    }
+  ]
+}

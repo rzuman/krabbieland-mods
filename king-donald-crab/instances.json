@@ -1,0 +1,34 @@
+{
+  "instances": [
+    {
+      "id": "sandcastle-1",
+      "type": "sandcastle",
+      "position": {
+        "x": 28,
+        "y": 0.5,
+        "z": -28
+      },
+      "interactionRadius": 8,
+      "interactionDelay": 5
+    },
+    {
+      "id": "goldengate-1",
+      "type": "goldengate",
+      "position": {
+        "x": 25,
+        "y": 0.5,
+        "z": -26
+      }
+    },
+    {
+      "id": "smartphone-1",
+      "type": "smartphone",
+      "position": {
+        "x": -6,
+        "y": 0.5,
+        "z": 4
+      },
+      "rotation": 0.4
+    }
+  ]
+}

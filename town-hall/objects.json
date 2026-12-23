@@ -1,0 +1,93 @@
+{
+  "models": [
+    {
+      "id": "town-hall",
+      "path": "models/town-hall.glb"
+    }
+  ],
+  "baseTypeVisuals": [
+    {
+      "type": "townhall",
+      "modelId": "mod:town-hall/town-hall",
+      "modelScale": 1.5,
+      "colliderSize": [2, 2.5, 2],
+      "colliderOffset": [0, 2.5, 0],
+      "collider": {
+        "type": "trimesh",
+        "modelId": "mod:town-hall/town-hall",
+        "scale": 1.5
+      },
+      "click": "open-panel",
+      "panel": {
+        "widgetSet": "policy-voting",
+        "titleKey": "policyVoting.header",
+        "accentColor": "#8B5CF6",
+        "narrator": {
+          "characterId": "communityLeader",
+          "messageKey": "narrators:communityLeader.greeting",
+          "audioKey": "communityLeader"
+        },
+        "tabs": [
+          {
+            "id": "current",
+            "labelKey": "policyVoting.tabs.voting",
+            "columns": [
+              [{ "widget": "vote", "headingKey": "policyVoting.proposals" }],
+              [{ "widget": "council" }]
+            ]
+          },
+          {
+            "id": "propose",
+            "labelKey": "policyVoting.tabs.propose",
+            "columns": [
+              [{ "widget": "propose", "headingKey": "policyVoting.proposals" }],
+              [{ "widget": "council" }]
+            ]
+          },
+          {
+            "id": "active",
+            "labelKey": "policyVoting.tabs.activePolicy",
+            "countOf": "activePolicies",
+            "columns": [
+              [
+                {
+                  "widget": "activePolicies",
+                  "headingKey": "policyVoting.proposals"
+                }
+              ],
+              [{ "widget": "council" }]
+            ]
+          },
+          {
+            "id": "history",
+            "labelKey": "policyVoting.tabs.history",
+            "columns": [
+              [{ "widget": "history", "headingKey": "policyVoting.proposals" }],
+              [{ "widget": "council" }]
+            ]
+          },
+          {
+            "id": "beachVibes",
+            "labelKey": "policyVoting.tabs.beachVibes",
+            "columns": [[{ "widget": "communityStats" }]]
+          },
+          {
+            "id": "logbook",
+            "labelKey": "policyVoting.tabs.logbook",
+            "columns": [[{ "widget": "logbook" }]]
+          },
+          {
+            "id": "settings",
+            "labelKey": "policyVoting.tabs.settings",
+            "columns": [
+              [
+                { "widget": "settings", "headingKey": "policyVoting.proposals" }
+              ],
+              [{ "widget": "council" }]
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "events": {
+    "crystaltower": {
+      "touched": "The Crystal Tower hums — you feel 10 kelp richer.",
+      "windfall": "The Crystal Tower bursts with light! 30 kelp and a wave of hope wash over the island."
+    },
+    "crystalcluster_pearl": {
+      "offering": "The Pearl Shrine sighs and leaves a pearl in the sand."
+    },
+    "crystalcluster_stress": {
+      "exhale": "Your shoulders drop. The Stress Cairn drinks your worry."
+    },
+    "crystalcluster_hope": {
+      "beacon": "The Hope Beacon flares — the whole island feels it."
+    },
+    "crystalcluster_wish": {
+      "windfall": "The Wishing Stone clinks. 15 kelp lands in your pocket.",
+      "welcome": "The Wishing Stone glints as you arrive — make a wish."
+    }
+  }
+}

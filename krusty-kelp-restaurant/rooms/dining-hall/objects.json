@@ -1,0 +1,94 @@
+{
+  "instances": [
+    {
+      "id": "restaurant_shell-1",
+      "type": "restaurant_shell",
+      "position": { "x": 0, "y": 0, "z": 0 },
+      "rotation": 0
+    },
+    {
+      "id": "dining_table-1",
+      "type": "dining_table",
+      "position": { "x": -5, "y": 0, "z": -2 },
+      "rotation": 0
+    },
+    {
+      "id": "dining_table-2",
+      "type": "dining_table",
+      "position": { "x": 5, "y": 0, "z": -2 },
+      "rotation": 0
+    },
+    {
+      "id": "dining_table-3",
+      "type": "dining_table",
+      "position": { "x": -5, "y": 0, "z": 3 },
+      "rotation": 0
+    },
+    {
+      "id": "dining_table-4",
+      "type": "dining_table",
+      "position": { "x": 5, "y": 0, "z": 3 },
+      "rotation": 0
+    },
+    {
+      "id": "dining_bench-1",
+      "type": "dining_bench",
+      "position": { "x": -5, "y": 0, "z": -3.2 },
+      "rotation": 0
+    },
+    {
+      "id": "dining_bench-2",
+      "type": "dining_bench",
+      "position": { "x": -5, "y": 0, "z": -0.8 },
+      "rotation": 0
+    },
+    {
+      "id": "dining_bench-3",
+      "type": "dining_bench",
+      "position": { "x": 5, "y": 0, "z": -3.2 },
+      "rotation": 0
+    },
+    {
+      "id": "dining_bench-4",
+      "type": "dining_bench",
+      "position": { "x": 5, "y": 0, "z": -0.8 },
+      "rotation": 0
+    },
+    {
+      "id": "dining_bench-5",
+      "type": "dining_bench",
+      "position": { "x": -5, "y": 0, "z": 1.8 },
+      "rotation": 0
+    },
+    {
+      "id": "dining_bench-6",
+      "type": "dining_bench",
+      "position": { "x": -5, "y": 0, "z": 4.2 },
+      "rotation": 0
+    },
+    {
+      "id": "dining_bench-7",
+      "type": "dining_bench",
+      "position": { "x": 5, "y": 0, "z": 1.8 },
+      "rotation": 0
+    },
+    {
+      "id": "dining_bench-8",
+      "type": "dining_bench",
+      "position": { "x": 5, "y": 0, "z": 4.2 },
+      "rotation": 0
+    },
+    {
+      "id": "serving_counter-1",
+      "type": "serving_counter",
+      "position": { "x": 0, "y": 0, "z": 6.5 },
+      "rotation": 0
+    },
+    {
+      "id": "exit_portal-1",
+      "type": "exit_portal",
+      "position": { "x": 0, "y": 0.5, "z": -6.5 },
+      "rotation": 0
+    }
+  ]
+}

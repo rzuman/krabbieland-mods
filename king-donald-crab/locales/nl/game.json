@@ -1,0 +1,55 @@
+{
+  "mod": {
+    "king-donald-crab/objects": {
+      "sandcastle": {
+        "name": "Reuzenzandkasteel",
+        "description": "Een enorm zandkasteel hoog in de bergen!"
+      },
+      "goldengate": {
+        "name": "Gouden Poort",
+        "description": "Een chique verguld smeedijzeren poort"
+      },
+      "smartphone": {
+        "name": "InstaCrab",
+        "description": "Een weggegooide telefoon met nog een nep-nieuwsbericht op het scherm"
+      }
+    },
+    "king-donald-crab/instacrab": {
+      "posts": {
+        "donald97": {
+          "caption": "👑 Jullie hebben gesproken. Jullie hebben gekozen. Samen maken we Krabbieland WEER GROOT! 97% van de krabbies heeft op MIJ gestemd als opperverhuurder. HISTORISCH!"
+        },
+        "omaTea": {
+          "caption": "Een rustige ochtend met schelpenthee en het tij. De jonge krabbies haasten zich, altijd haasten. Sommige schelpen passen pas als je stopt met jagen. 🐚"
+        },
+        "rentalCrisis": {
+          "caption": "LAATSTE NIEUWS: Huren zijn prima betaalbaar, zeggen verhuurders. Dakloosheid 'een persoonlijke keuze'. Dit is HET MOMENT om in een derde schelp te investeren."
+        },
+        "hubertJanVault": {
+          "caption": "Net de kluis opnieuw geteld. Nog steeds van mij. Huilende krabbies aan de deur — gebruik alstublieft de zij-ingang, ik werk. 💰"
+        },
+        "seagullConspiracy": {
+          "caption": "WORD WAKKER KRABBIELAND. De meeuwen zijn geen 'natuurlijke vijanden'. Kijk naar de patronen. Kijk naar de TIMING. Ze zijn betaald. Door WIE? Reageer met je theorieën. 👁️"
+        }
+      }
+    },
+    "king-donald-crab/quests": {
+      "premiumSandEmpire": {
+        "title": "Marco's Premium Zand",
+        "description": "Marco heeft een businessidee. Het is... zand. Maar DUUR zand.",
+        "objectives": {
+          "step1": "Hoor Marco's pitch in de winkel",
+          "step2": "Speur een zandkasteel af voor het perfecte sample",
+          "step3": "Terug voor de grote opening"
+        },
+        "dialog": {
+          "step1": "Welkom, welkom! Je kijkt naar de toekomstige CEO van Marco's Premium Sand™! Ik weet wat je denkt — 'het is toch gewoon zand.' MIS. Dit is handgeplukt, in maanlicht gedroogd, AMBACHTELIJK zand. Haal even samples voor me!",
+          "step2page1": "AHA! Een zandkasteel in het wild! Kijk die textuur. Kijk die KORREL. Dit is geen amateur-strandzand — iemand met SMAAK heeft dit gebouwd.",
+          "step2page2": "Zie hoe het z'n vorm houdt? Dat is structurele integriteit. Dat is ARCHITECTUUR. Niemand hoeft te weten dat ik het van een willekeurig kasteel schepte. We noemen het gewoon 'Meesterbouwer Kwaliteit.'",
+          "step2page3": "Sample in de zak! De marketingregel heb ik al klaar. Namelijk: 'Zorgvuldig geselecteerd van de fijnste kustmonumenten.' Wat technisch klopt. Terug naar de winkel — het imperium wacht!",
+          "step3": "AANSCHOUW! Marco's Premium Sand™ is OPEN! We hebben 'Zonsondergang Goud' van het westen, 'Mystiek Grijs' van bij de grot, en mijn bestseller — 'Gewoon Zand Maar Op een Chique Stapel' van net hierbuiten. Een krabbie vroeg of het bio is. Ik zei ja. Is het dat? WIE ZAL HET ZEGGEN. Magie van marketing!"
+        }
+      }
+    }
+  }
+}

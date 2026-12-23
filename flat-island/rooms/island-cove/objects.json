@@ -1,0 +1,184 @@
+{
+  "instances": [
+    {
+      "id": "exit_portal-1",
+      "type": "exit_portal",
+      "position": {
+        "x": 4,
+        "y": 0.8,
+        "z": 0
+      },
+      "rotation": 0
+    },
+    {
+      "id": "legacy-mr-crabs-1",
+      "type": "legacy-mr-crabs",
+      "position": {
+        "x": 5,
+        "y": 0.5,
+        "z": 3
+      },
+      "rotation": 3.326
+    },
+    {
+      "id": "legacy-crab-no-shell-1",
+      "type": "legacy-crab-no-shell",
+      "position": {
+        "x": 3,
+        "y": 0.5,
+        "z": 5
+      },
+      "rotation": 2.541
+    },
+    {
+      "id": "legacy-crab-no-shell-realistic-1",
+      "type": "legacy-crab-no-shell-realistic",
+      "position": {
+        "x": 1.5,
+        "y": 0.5,
+        "z": 5
+      },
+      "rotation": 2.541
+    },
+    {
+      "id": "legacy-crab-no-shell-test-1",
+      "type": "legacy-crab-no-shell-test",
+      "position": {
+        "x": 4.5,
+        "y": 0.5,
+        "z": 5
+      },
+      "rotation": 2.541
+    },
+    {
+      "id": "legacy-crab-with-shell-1",
+      "type": "legacy-crab-with-shell",
+      "position": {
+        "x": 2.5,
+        "y": 0.5,
+        "z": -6
+      },
+      "rotation": 1.8
+    },
+    {
+      "id": "legacy-crab-worldskills-1",
+      "type": "legacy-crab-worldskills",
+      "position": {
+        "x": -5,
+        "y": 0.5,
+        "z": 1.5
+      },
+      "rotation": 4.718
+    },
+    {
+      "id": "legacy-crab-robot-1",
+      "type": "legacy-crab-robot",
+      "position": {
+        "x": -2.5,
+        "y": 0.5,
+        "z": -2.5
+      },
+      "rotation": 3.532
+    },
+    {
+      "id": "legacy-crabsky-1",
+      "type": "legacy-crabsky",
+      "position": {
+        "x": -3.5,
+        "y": 0.5,
+        "z": 3
+      },
+      "rotation": 0.636
+    },
+    {
+      "id": "legacy-plushie-hermit-crab-1",
+      "type": "legacy-plushie-hermit-crab",
+      "position": {
+        "x": 0,
+        "y": 0.5,
+        "z": -1.5
+      },
+      "rotation": 5.757
+    },
+    {
+      "id": "legacy-senior-snippy-1",
+      "type": "legacy-senior-snippy",
+      "position": {
+        "x": 1,
+        "y": 0.5,
+        "z": 2
+      },
+      "rotation": 5.373
+    },
+    {
+      "id": "legacy-crab-hat-1",
+      "type": "legacy-crab-hat",
+      "position": {
+        "x": -4.5,
+        "y": 0.5,
+        "z": -1.5
+      },
+      "rotation": 5.117
+    },
+    {
+      "id": "legacy-krabbel-1",
+      "type": "legacy-krabbel",
+      "position": {
+        "x": 6,
+        "y": 0.5,
+        "z": 0
+      },
+      "rotation": 5.644
+    },
+    {
+      "id": "legacy-shell-04-snail-1",
+      "type": "legacy-shell-04-snail",
+      "position": {
+        "x": 1.5,
+        "y": 0.5,
+        "z": 0
+      },
+      "rotation": 4.311
+    },
+    {
+      "id": "legacy-tropical-shell-05-stramonita-1",
+      "type": "legacy-tropical-shell-05-stramonita",
+      "position": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 6
+      },
+      "rotation": 3.315
+    },
+    {
+      "id": "legacy-shell-06-limpet-1",
+      "type": "legacy-shell-06-limpet",
+      "position": {
+        "x": -6.5,
+        "y": 0.5,
+        "z": 0
+      },
+      "rotation": 3.237
+    },
+    {
+      "id": "legacy-tropical-shell-06-grinning-tun-1",
+      "type": "legacy-tropical-shell-06-grinning-tun",
+      "position": {
+        "x": 2.5,
+        "y": 0.5,
+        "z": -3.5
+      },
+      "rotation": 5.548
+    },
+    {
+      "id": "legacy-pearl-shell-05-conch-1",
+      "type": "legacy-pearl-shell-05-conch",
+      "position": {
+        "x": 4.5,
+        "y": 0.5,
+        "z": -2
+      },
+      "rotation": 3.046
+    }
+  ]
+}

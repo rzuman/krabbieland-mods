@@ -1,0 +1,24 @@
+{
+  "id": "krusty-kelp-restaurant",
+  "name": "Krusty Kelp Restaurant",
+  "author": "Krabbieland Team",
+  "version": "0.1.0",
+  "compatVersion": 2,
+  "thumbnail": "thumbnail.webp",
+  "rooms": [
+    {
+      "id": "dining-hall",
+      "nameLocaleKey": "mod:krusty-kelp-restaurant/dining-hall:name",
+      "size": 8,
+      "spawn": { "x": 0, "y": 1.5, "z": 0 },
+      "lighting": {
+        "preset": "interior_warm",
+        "ambientIntensity": 0.9
+      },
+      "detailOverrides": {
+        "outdoorEnabled": false
+      },
+      "interiorChrome": false
+    }
+  ]
+}

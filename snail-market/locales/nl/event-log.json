@@ -1,0 +1,18 @@
+{
+  "mod": {
+    "snail-market/market": {
+      "arrived": "🐌 Selma's Slakkenmarkt is er! Alleen vandaag zeldzame spullen.",
+      "packedUp": "🐌 Selma heeft haar kraam ingepakt. Tot volgende week!",
+      "refusals": {
+        "closed": "De slakkenmarkt is nu dicht.",
+        "soldOut": "Uitverkocht! Iemand was sneller.",
+        "limit": "Selma verkoopt maximaal 2 spullen per krabbie per marktdag.",
+        "alreadyOwned": "Je krabbie heeft dit aandenken al.",
+        "noShell": "Schelpversiering kan alleen op een schelp die van je krabbie is.",
+        "noKelp": "Niet genoeg kelp.",
+        "alreadyWorn": "Je schelp heeft dit al.",
+        "notPossessed": "Word eerst een krabbie om iets te kopen."
+      }
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "flat-island": {
+    "name": "Plat Eiland",
+    "description": "Diep onder water ligt ergens een glanzende schelp. Sommigen zeggen dat hij ergens heen leidt. Binnenkort meer info."
+  },
+  "flat-island/island-cove": {
+    "name": "Dit kan jouw eiland zijn"
+  },
+  "flat-island/objects/legacy-crab-hat": {
+    "name": "Standbeeld Hoedjeskrab",
+    "description": "De bouwerkrab die begon als een hoed."
+  },
+  "flat-island/objects/legacy-crab-no-shell": {
+    "name": "Standbeeld Naakte Krab",
+    "description": "Een stenen afbeelding van de klassieke schelploze krab."
+  },
+  "flat-island/objects/legacy-crab-no-shell-realistic": {
+    "name": "Naakte Krab met Realistische Textuur",
+    "description": "De naakte krab draagt de oude \"realistische\" textuur — vroeger de basistextuur voor elke krab in het spel."
+  },
+  "flat-island/objects/legacy-crab-no-shell-test": {
+    "name": "Naakte Krab met UV-Testraster",
+    "description": "De naakte krab draagt het oude UV-raster — hulpmiddel voor artiesten bij nieuwe krabtexturen."
+  },
+  "flat-island/objects/legacy-crab-robot": {
+    "name": "Standbeeld Robotkrab",
+    "description": "Een roestende cyber-krab uit een vervlogen update."
+  },
+  "flat-island/objects/legacy-crab-with-shell": {
+    "name": "Standbeeld Krab met Schelp",
+    "description": "Een stenen afbeelding van de klassieke schelp-dragende krab."
+  },
+  "flat-island/objects/legacy-crab-worldskills": {
+    "name": "Standbeeld WorldSkills-Krab",
+    "description": "Een gepensioneerd wedstrijd-krabstandbeeld."
+  },
+  "flat-island/objects/legacy-crabsky": {
+    "name": "Standbeeld Skykrab",
+    "description": "Een gestileerde krab uit de vroege kunstexperimenten."
+  },
+  "flat-island/objects/legacy-krabbel": {
+    "name": "Standbeeld Krabbel",
+    "description": "De originele protagonist, vóór hij een garderobe had."
+  },
+  "flat-island/objects/legacy-mr-crabs": {
+    "name": "Standbeeld van Mr. Crabs",
+    "description": "Een verweerd beeld van de grote Mr. Crabs, gepensioneerd van actieve dienst."
+  },
+  "flat-island/objects/legacy-pearl-shell-05-conch": {
+    "name": "Oude Parelmoerconch",
+    "description": "Een parel-bekleedde conch uit de originele set."
+  },
+  "flat-island/objects/legacy-plushie-hermit-crab": {
+    "name": "Standbeeld Knuffelkrab",
+    "description": "Een knuffelkrab, vereeuwigd in steen."
+  },
+  "flat-island/objects/legacy-senior-snippy": {
+    "name": "Standbeeld Senior Snippy",
+    "description": "De burgemeester emeritus, gebeiteld in staatsie."
+  },
+  "flat-island/objects/legacy-shell-04-snail": {
+    "name": "Oude Slakschelp",
+    "description": "Een verweerde slakschelp uit de vroegste builds."
+  },
+  "flat-island/objects/legacy-shell-06-limpet": {
+    "name": "Oude Napschelp",
+    "description": "Een napschelp uit een vervlogen build."
+  },
+  "flat-island/objects/legacy-tropical-shell-05-stramonita": {
+    "name": "Oude Stramonitaschelp",
+    "description": "Een gepensioneerde murex-voorganger."
+  },
+  "flat-island/objects/legacy-tropical-shell-06-grinning-tun": {
+    "name": "Oude Grijnzende Tonschelp",
+    "description": "Een pre-Trellis tonschelp."
+  },
+  "flat-island/objects/trash-building-cones-fishing-net-polya": {
+    "name": "Vuilkegel",
+    "description": "Een puntig stuk strandafval — goed voor hoeken en toppen."
+  },
+  "flat-island/objects/trash-building-cones-mask-surgical": {
+    "name": "Vuilkegel",
+    "description": "Een puntig stuk strandafval — goed voor hoeken en toppen."
+  },
+  "flat-island/objects/trash-building-cubes-barrel-fuel-gas": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-cubes-barrel-rusty": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-cubes-barrel-rusty-oil": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-cubes-can-tin-4": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-cubes-can-tin-lowpoly": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-cubes-can-tin-trash": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-cubes-chips-tube": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-cubes-coffee-tin-cigbutts": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-cubes-container-lowpoly": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-cubes-cup-coffee-starbucks-xmas": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-cubes-cup-paper-mcd": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-cubes-cup-styrofoam": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-cubes-milk-carton-tiny": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-cubes-rubber-duck-classic": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-cubes-rubber-duck-tiny": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-cubes-shoe-old-converse": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-cubes-shoe-old-leather": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-cubes-tire-old-lowpoly": {
+    "name": "Vuilblok",
+    "description": "Een kubusvormig stuk aangespoeld afval — stapelbaar als muur of pilaar."
+  },
+  "flat-island/objects/trash-building-panels-condom-wrapper": {
+    "name": "Vuilpaneel",
+    "description": "Een plat, plaatachtig stuk vuil — leest als een muur of bord."
+  },
+  "flat-island/objects/trash-building-panels-driftwood-beachwood": {
+    "name": "Vuilpaneel",
+    "description": "Een plat, plaatachtig stuk vuil — leest als een muur of bord."
+  },
+  "flat-island/objects/trash-building-panels-driftwood-carving-lowpoly": {
+    "name": "Vuilpaneel",
+    "description": "Een plat, plaatachtig stuk vuil — leest als een muur of bord."
+  },
+  "flat-island/objects/trash-building-panels-message-in-bottle-lowpoly": {
+    "name": "Vuilpaneel",
+    "description": "Een plat, plaatachtig stuk vuil — leest als een muur of bord."
+  },
+  "flat-island/objects/trash-building-panels-message-in-bottle-mini": {
+    "name": "Vuilpaneel",
+    "description": "Een plat, plaatachtig stuk vuil — leest als een muur of bord."
+  },
+  "flat-island/objects/trash-building-rods-battery-aa": {
+    "name": "Vuilstaaf",
+    "description": "Een lang cilindervormig stuk — fles, batterij of paal."
+  },
+  "flat-island/objects/trash-building-rods-bottle-beer-dusty": {
+    "name": "Vuilstaaf",
+    "description": "Een lang cilindervormig stuk — fles, batterij of paal."
+  },
+  "flat-island/objects/trash-building-rods-bottle-plastic-dirty": {
+    "name": "Vuilstaaf",
+    "description": "Een lang cilindervormig stuk — fles, batterij of paal."
+  },
+  "flat-island/objects/trash-building-rods-bottle-wine": {
+    "name": "Vuilstaaf",
+    "description": "Een lang cilindervormig stuk — fles, batterij of paal."
+  },
+  "flat-island/objects/trash-building-rods-bottle-wine-lowpoly": {
+    "name": "Vuilstaaf",
+    "description": "Een lang cilindervormig stuk — fles, batterij of paal."
+  },
+  "flat-island/objects/trash-building-rods-lighter-basic": {
+    "name": "Vuilstaaf",
+    "description": "Een lang cilindervormig stuk — fles, batterij of paal."
+  },
+  "flat-island/objects/trash-building-rods-toothbrush-a": {
+    "name": "Vuilstaaf",
+    "description": "Een lang cilindervormig stuk — fles, batterij of paal."
+  },
+  "flat-island/objects/trash-building-slabs-ashtray": {
+    "name": "Vuilplaat",
+    "description": "Een plat vierkant stuk — vloertegel of platform."
+  },
+  "flat-island/objects/trash-building-slabs-ashtray-used": {
+    "name": "Vuilplaat",
+    "description": "Een plat vierkant stuk — vloertegel of platform."
+  },
+  "flat-island/objects/trash-building-slabs-can-crushed": {
+    "name": "Vuilplaat",
+    "description": "Een plat vierkant stuk — vloertegel of platform."
+  },
+  "flat-island/objects/trash-building-slabs-can-tin-rusty": {
+    "name": "Vuilplaat",
+    "description": "Een plat vierkant stuk — vloertegel of platform."
+  },
+  "flat-island/objects/trash-building-slabs-driftwood-log": {
+    "name": "Vuilplaat",
+    "description": "Een plat vierkant stuk — vloertegel of platform."
+  },
+  "flat-island/objects/trash-building-slabs-wrapper-candy-a": {
+    "name": "Vuilplaat",
+    "description": "Een plat vierkant stuk — vloertegel of platform."
+  },
+  "flat-island/objects/trash-building-slabs-wrapper-chamomile": {
+    "name": "Vuilplaat",
+    "description": "Een plat vierkant stuk — vloertegel of platform."
+  },
+  "flat-island/objects/trash-building-slabs-wrapper-chocolate": {
+    "name": "Vuilplaat",
+    "description": "Een plat vierkant stuk — vloertegel of platform."
+  },
+  "flat-island/objects/trash-building-tunnel-chips-tube-open": {
+    "name": "Vuiltunnel",
+    "description": "Een open buis — doorkruipbaar of als luchtkanaal."
+  },
+  "flat-island/objects/trash-building-walls-chip-bag-lowpoly": {
+    "name": "Vuilmuur",
+    "description": "Een groot plat stuk, met de hand gekozen als muursectie."
+  },
+  "flat-island/objects/trash-building-walls-shoe-worn-leather": {
+    "name": "Vuilmuur",
+    "description": "Een groot plat stuk, met de hand gekozen als muursectie."
+  },
+  "flat-island/objects/trash-building-walls-tire-dirt-old": {
+    "name": "Vuilmuur",
+    "description": "Een groot plat stuk, met de hand gekozen als muursectie."
+  },
+  "flat-island/objects/trash-building-walls-tire-old-dirty": {
+    "name": "Vuilmuur",
+    "description": "Een groot plat stuk, met de hand gekozen als muursectie."
+  },
+  "flat-island/objects/trash-building-walls-tire-old-rusty": {
+    "name": "Vuilmuur",
+    "description": "Een groot plat stuk, met de hand gekozen als muursectie."
+  }
+}

@@ -1,0 +1,1014 @@
+{
+  "models": [
+    {
+      "id": "legacy-crab-hat",
+      "path": "models/legacy/crabs/crab-hat.glb"
+    },
+    {
+      "id": "legacy-crab-no-shell",
+      "path": "models/legacy/crabs/crab_no_shell.glb"
+    },
+    {
+      "id": "legacy-crab-no-shell-realistic",
+      "path": "models/legacy/crabs/crab_no_shell_realistic.glb"
+    },
+    {
+      "id": "legacy-crab-no-shell-test",
+      "path": "models/legacy/crabs/crab_no_shell_test.glb"
+    },
+    {
+      "id": "legacy-crab-robot",
+      "path": "models/legacy/crabs/crab-robot.glb"
+    },
+    {
+      "id": "legacy-crab-with-shell",
+      "path": "models/legacy/crabs/crab_with_shell.glb"
+    },
+    {
+      "id": "legacy-crab-worldskills",
+      "path": "models/legacy/crabs/crab-worldskills.glb"
+    },
+    {
+      "id": "legacy-crabsky",
+      "path": "models/legacy/crabs/crabsky.glb"
+    },
+    {
+      "id": "legacy-krabbel",
+      "path": "models/legacy/crabs/krabbel.glb"
+    },
+    {
+      "id": "legacy-mr-crabs",
+      "path": "models/legacy/crabs/mr_crabs.glb"
+    },
+    {
+      "id": "legacy-pearl-shell-05-conch",
+      "path": "models/legacy/shells/pearl-shell-05-conch.glb"
+    },
+    {
+      "id": "legacy-plushie-hermit-crab",
+      "path": "models/legacy/crabs/plushie-hermit-crab.glb"
+    },
+    {
+      "id": "legacy-senior-snippy",
+      "path": "models/legacy/crabs/senior-snippy.glb"
+    },
+    {
+      "id": "legacy-shell-04-snail",
+      "path": "models/legacy/shells/shell-04-snail.glb"
+    },
+    {
+      "id": "legacy-shell-06-limpet",
+      "path": "models/legacy/shells/shell-06-limpet.glb"
+    },
+    {
+      "id": "legacy-tropical-shell-05-stramonita",
+      "path": "models/legacy/shells/tropical-shell-05-stramonita.glb"
+    },
+    {
+      "id": "legacy-tropical-shell-06-grinning-tun",
+      "path": "models/legacy/shells/tropical-shell-06-grinning-tun.glb"
+    },
+    {
+      "id": "trash-building-cones-fishing-net-polya",
+      "path": "models/trash/building/cones/fishing-net-polya.glb"
+    },
+    {
+      "id": "trash-building-cones-mask-surgical",
+      "path": "models/trash/building/cones/mask-surgical.glb"
+    },
+    {
+      "id": "trash-building-cubes-barrel-fuel-gas",
+      "path": "models/trash/building/cubes/barrel-fuel-gas.glb"
+    },
+    {
+      "id": "trash-building-cubes-barrel-rusty",
+      "path": "models/trash/building/cubes/barrel-rusty.glb"
+    },
+    {
+      "id": "trash-building-cubes-barrel-rusty-oil",
+      "path": "models/trash/building/cubes/barrel-rusty-oil.glb"
+    },
+    {
+      "id": "trash-building-cubes-can-tin-4",
+      "path": "models/trash/building/cubes/can-tin-4.glb"
+    },
+    {
+      "id": "trash-building-cubes-can-tin-lowpoly",
+      "path": "models/trash/building/cubes/can-tin-lowpoly.glb"
+    },
+    {
+      "id": "trash-building-cubes-can-tin-trash",
+      "path": "models/trash/building/cubes/can-tin-trash.glb"
+    },
+    {
+      "id": "trash-building-cubes-chips-tube",
+      "path": "models/trash/building/cubes/chips-tube.glb"
+    },
+    {
+      "id": "trash-building-cubes-coffee-tin-cigbutts",
+      "path": "models/trash/building/cubes/coffee-tin-cigbutts.glb"
+    },
+    {
+      "id": "trash-building-cubes-container-lowpoly",
+      "path": "models/trash/building/cubes/container-lowpoly.glb"
+    },
+    {
+      "id": "trash-building-cubes-cup-coffee-starbucks-xmas",
+      "path": "models/trash/building/cubes/cup-coffee-starbucks-xmas.glb"
+    },
+    {
+      "id": "trash-building-cubes-cup-paper-mcd",
+      "path": "models/trash/building/cubes/cup-paper-mcd.glb"
+    },
+    {
+      "id": "trash-building-cubes-cup-styrofoam",
+      "path": "models/trash/building/cubes/cup-styrofoam.glb"
+    },
+    {
+      "id": "trash-building-cubes-milk-carton-tiny",
+      "path": "models/trash/building/cubes/milk-carton-tiny.glb"
+    },
+    {
+      "id": "trash-building-cubes-rubber-duck-classic",
+      "path": "models/trash/building/cubes/rubber-duck-classic.glb"
+    },
+    {
+      "id": "trash-building-cubes-rubber-duck-tiny",
+      "path": "models/trash/building/cubes/rubber-duck-tiny.glb"
+    },
+    {
+      "id": "trash-building-cubes-shoe-old-converse",
+      "path": "models/trash/building/cubes/shoe-old-converse.glb"
+    },
+    {
+      "id": "trash-building-cubes-shoe-old-leather",
+      "path": "models/trash/building/cubes/shoe-old-leather.glb"
+    },
+    {
+      "id": "trash-building-cubes-tire-old-lowpoly",
+      "path": "models/trash/building/cubes/tire-old-lowpoly.glb"
+    },
+    {
+      "id": "trash-building-panels-condom-wrapper",
+      "path": "models/trash/building/panels/condom-wrapper.glb"
+    },
+    {
+      "id": "trash-building-panels-driftwood-beachwood",
+      "path": "models/trash/building/panels/driftwood-beachwood.glb"
+    },
+    {
+      "id": "trash-building-panels-driftwood-carving-lowpoly",
+      "path": "models/trash/building/panels/driftwood-carving-lowpoly.glb"
+    },
+    {
+      "id": "trash-building-panels-message-in-bottle-lowpoly",
+      "path": "models/trash/building/panels/message-in-bottle-lowpoly.glb"
+    },
+    {
+      "id": "trash-building-panels-message-in-bottle-mini",
+      "path": "models/trash/building/panels/message-in-bottle-mini.glb"
+    },
+    {
+      "id": "trash-building-rods-battery-aa",
+      "path": "models/trash/building/rods/battery-aa.glb"
+    },
+    {
+      "id": "trash-building-rods-bottle-beer-dusty",
+      "path": "models/trash/building/rods/bottle-beer-dusty.glb"
+    },
+    {
+      "id": "trash-building-rods-bottle-plastic-dirty",
+      "path": "models/trash/building/rods/bottle-plastic-dirty.glb"
+    },
+    {
+      "id": "trash-building-rods-bottle-wine",
+      "path": "models/trash/building/rods/bottle-wine.glb"
+    },
+    {
+      "id": "trash-building-rods-bottle-wine-lowpoly",
+      "path": "models/trash/building/rods/bottle-wine-lowpoly.glb"
+    },
+    {
+      "id": "trash-building-rods-lighter-basic",
+      "path": "models/trash/building/rods/lighter-basic.glb"
+    },
+    {
+      "id": "trash-building-rods-toothbrush-a",
+      "path": "models/trash/building/rods/toothbrush-a.glb"
+    },
+    {
+      "id": "trash-building-slabs-ashtray",
+      "path": "models/trash/building/slabs/ashtray.glb"
+    },
+    {
+      "id": "trash-building-slabs-ashtray-used",
+      "path": "models/trash/building/slabs/ashtray-used.glb"
+    },
+    {
+      "id": "trash-building-slabs-can-crushed",
+      "path": "models/trash/building/slabs/can-crushed.glb"
+    },
+    {
+      "id": "trash-building-slabs-can-tin-rusty",
+      "path": "models/trash/building/slabs/can-tin-rusty.glb"
+    },
+    {
+      "id": "trash-building-slabs-driftwood-log",
+      "path": "models/trash/building/slabs/driftwood-log.glb"
+    },
+    {
+      "id": "trash-building-slabs-wrapper-candy-a",
+      "path": "models/trash/building/slabs/wrapper-candy-a.glb"
+    },
+    {
+      "id": "trash-building-slabs-wrapper-chamomile",
+      "path": "models/trash/building/slabs/wrapper-chamomile.glb"
+    },
+    {
+      "id": "trash-building-slabs-wrapper-chocolate",
+      "path": "models/trash/building/slabs/wrapper-chocolate.glb"
+    },
+    {
+      "id": "trash-building-tunnel-chips-tube-open",
+      "path": "models/trash/building/tunnel/chips-tube-open.glb"
+    },
+    {
+      "id": "trash-building-walls-chip-bag-lowpoly",
+      "path": "models/trash/building/walls/chip-bag-lowpoly.glb"
+    },
+    {
+      "id": "trash-building-walls-shoe-worn-leather",
+      "path": "models/trash/building/walls/shoe-worn-leather.glb"
+    },
+    {
+      "id": "trash-building-walls-tire-dirt-old",
+      "path": "models/trash/building/walls/tire-dirt-old.glb"
+    },
+    {
+      "id": "trash-building-walls-tire-old-dirty",
+      "path": "models/trash/building/walls/tire-old-dirty.glb"
+    },
+    {
+      "id": "trash-building-walls-tire-old-rusty",
+      "path": "models/trash/building/walls/tire-old-rusty.glb"
+    }
+  ],
+  "objects": [
+    {
+      "id": "legacy-crab-hat",
+      "name": "mod:flat-island/objects/legacy-crab-hat:name",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "description": "mod:flat-island/objects/legacy-crab-hat:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/legacy-crab-hat",
+      "isPlaceable": false,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "legacy-crab-no-shell",
+      "name": "mod:flat-island/objects/legacy-crab-no-shell:name",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "description": "mod:flat-island/objects/legacy-crab-no-shell:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/legacy-crab-no-shell",
+      "isPlaceable": false,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "legacy-crab-no-shell-realistic",
+      "name": "mod:flat-island/objects/legacy-crab-no-shell-realistic:name",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "description": "mod:flat-island/objects/legacy-crab-no-shell-realistic:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/legacy-crab-no-shell-realistic",
+      "isPlaceable": false,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "legacy-crab-no-shell-test",
+      "name": "mod:flat-island/objects/legacy-crab-no-shell-test:name",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "description": "mod:flat-island/objects/legacy-crab-no-shell-test:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/legacy-crab-no-shell-test",
+      "isPlaceable": false,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "legacy-crab-robot",
+      "name": "mod:flat-island/objects/legacy-crab-robot:name",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "description": "mod:flat-island/objects/legacy-crab-robot:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/legacy-crab-robot",
+      "isPlaceable": false,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "legacy-crab-with-shell",
+      "name": "mod:flat-island/objects/legacy-crab-with-shell:name",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "description": "mod:flat-island/objects/legacy-crab-with-shell:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/legacy-crab-with-shell",
+      "isPlaceable": false,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "legacy-crab-worldskills",
+      "name": "mod:flat-island/objects/legacy-crab-worldskills:name",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "description": "mod:flat-island/objects/legacy-crab-worldskills:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/legacy-crab-worldskills",
+      "isPlaceable": false,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "legacy-crabsky",
+      "name": "mod:flat-island/objects/legacy-crabsky:name",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "description": "mod:flat-island/objects/legacy-crabsky:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/legacy-crabsky",
+      "isPlaceable": false,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "legacy-krabbel",
+      "name": "mod:flat-island/objects/legacy-krabbel:name",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "description": "mod:flat-island/objects/legacy-krabbel:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/legacy-krabbel",
+      "isPlaceable": false,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "legacy-mr-crabs",
+      "name": "mod:flat-island/objects/legacy-mr-crabs:name",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "description": "mod:flat-island/objects/legacy-mr-crabs:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/legacy-mr-crabs",
+      "isPlaceable": false,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "legacy-pearl-shell-05-conch",
+      "name": "mod:flat-island/objects/legacy-pearl-shell-05-conch:name",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "description": "mod:flat-island/objects/legacy-pearl-shell-05-conch:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/legacy-pearl-shell-05-conch",
+      "isPlaceable": false,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "legacy-plushie-hermit-crab",
+      "name": "mod:flat-island/objects/legacy-plushie-hermit-crab:name",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "description": "mod:flat-island/objects/legacy-plushie-hermit-crab:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/legacy-plushie-hermit-crab",
+      "isPlaceable": false,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "legacy-senior-snippy",
+      "name": "mod:flat-island/objects/legacy-senior-snippy:name",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "description": "mod:flat-island/objects/legacy-senior-snippy:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/legacy-senior-snippy",
+      "isPlaceable": false,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "legacy-shell-04-snail",
+      "name": "mod:flat-island/objects/legacy-shell-04-snail:name",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "description": "mod:flat-island/objects/legacy-shell-04-snail:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/legacy-shell-04-snail",
+      "isPlaceable": false,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "legacy-shell-06-limpet",
+      "name": "mod:flat-island/objects/legacy-shell-06-limpet:name",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "description": "mod:flat-island/objects/legacy-shell-06-limpet:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/legacy-shell-06-limpet",
+      "isPlaceable": false,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "legacy-tropical-shell-05-stramonita",
+      "name": "mod:flat-island/objects/legacy-tropical-shell-05-stramonita:name",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "description": "mod:flat-island/objects/legacy-tropical-shell-05-stramonita:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/legacy-tropical-shell-05-stramonita",
+      "isPlaceable": false,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "legacy-tropical-shell-06-grinning-tun",
+      "name": "mod:flat-island/objects/legacy-tropical-shell-06-grinning-tun:name",
+      "emoji": "\ud83c\udfdb\ufe0f",
+      "description": "mod:flat-island/objects/legacy-tropical-shell-06-grinning-tun:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/legacy-tropical-shell-06-grinning-tun",
+      "isPlaceable": false,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cones-fishing-net-polya",
+      "name": "mod:flat-island/objects/trash-building-cones-fishing-net-polya:name",
+      "emoji": "\ud83d\udd3a",
+      "description": "mod:flat-island/objects/trash-building-cones-fishing-net-polya:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cones-fishing-net-polya",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cones-mask-surgical",
+      "name": "mod:flat-island/objects/trash-building-cones-mask-surgical:name",
+      "emoji": "\ud83d\udd3a",
+      "description": "mod:flat-island/objects/trash-building-cones-mask-surgical:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cones-mask-surgical",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-barrel-fuel-gas",
+      "name": "mod:flat-island/objects/trash-building-cubes-barrel-fuel-gas:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-barrel-fuel-gas:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-barrel-fuel-gas",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-barrel-rusty",
+      "name": "mod:flat-island/objects/trash-building-cubes-barrel-rusty:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-barrel-rusty:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-barrel-rusty",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-barrel-rusty-oil",
+      "name": "mod:flat-island/objects/trash-building-cubes-barrel-rusty-oil:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-barrel-rusty-oil:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-barrel-rusty-oil",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-can-tin-4",
+      "name": "mod:flat-island/objects/trash-building-cubes-can-tin-4:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-can-tin-4:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-can-tin-4",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-can-tin-lowpoly",
+      "name": "mod:flat-island/objects/trash-building-cubes-can-tin-lowpoly:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-can-tin-lowpoly:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-can-tin-lowpoly",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-can-tin-trash",
+      "name": "mod:flat-island/objects/trash-building-cubes-can-tin-trash:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-can-tin-trash:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-can-tin-trash",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-chips-tube",
+      "name": "mod:flat-island/objects/trash-building-cubes-chips-tube:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-chips-tube:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-chips-tube",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-coffee-tin-cigbutts",
+      "name": "mod:flat-island/objects/trash-building-cubes-coffee-tin-cigbutts:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-coffee-tin-cigbutts:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-coffee-tin-cigbutts",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-container-lowpoly",
+      "name": "mod:flat-island/objects/trash-building-cubes-container-lowpoly:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-container-lowpoly:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-container-lowpoly",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-cup-coffee-starbucks-xmas",
+      "name": "mod:flat-island/objects/trash-building-cubes-cup-coffee-starbucks-xmas:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-cup-coffee-starbucks-xmas:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-cup-coffee-starbucks-xmas",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-cup-paper-mcd",
+      "name": "mod:flat-island/objects/trash-building-cubes-cup-paper-mcd:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-cup-paper-mcd:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-cup-paper-mcd",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-cup-styrofoam",
+      "name": "mod:flat-island/objects/trash-building-cubes-cup-styrofoam:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-cup-styrofoam:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-cup-styrofoam",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-milk-carton-tiny",
+      "name": "mod:flat-island/objects/trash-building-cubes-milk-carton-tiny:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-milk-carton-tiny:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-milk-carton-tiny",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-rubber-duck-classic",
+      "name": "mod:flat-island/objects/trash-building-cubes-rubber-duck-classic:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-rubber-duck-classic:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-rubber-duck-classic",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-rubber-duck-tiny",
+      "name": "mod:flat-island/objects/trash-building-cubes-rubber-duck-tiny:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-rubber-duck-tiny:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-rubber-duck-tiny",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-shoe-old-converse",
+      "name": "mod:flat-island/objects/trash-building-cubes-shoe-old-converse:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-shoe-old-converse:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-shoe-old-converse",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-shoe-old-leather",
+      "name": "mod:flat-island/objects/trash-building-cubes-shoe-old-leather:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-shoe-old-leather:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-shoe-old-leather",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-cubes-tire-old-lowpoly",
+      "name": "mod:flat-island/objects/trash-building-cubes-tire-old-lowpoly:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-cubes-tire-old-lowpoly:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-cubes-tire-old-lowpoly",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-panels-condom-wrapper",
+      "name": "mod:flat-island/objects/trash-building-panels-condom-wrapper:name",
+      "emoji": "\ud83d\uddbc",
+      "description": "mod:flat-island/objects/trash-building-panels-condom-wrapper:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-panels-condom-wrapper",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-panels-driftwood-beachwood",
+      "name": "mod:flat-island/objects/trash-building-panels-driftwood-beachwood:name",
+      "emoji": "\ud83d\uddbc",
+      "description": "mod:flat-island/objects/trash-building-panels-driftwood-beachwood:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-panels-driftwood-beachwood",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-panels-driftwood-carving-lowpoly",
+      "name": "mod:flat-island/objects/trash-building-panels-driftwood-carving-lowpoly:name",
+      "emoji": "\ud83d\uddbc",
+      "description": "mod:flat-island/objects/trash-building-panels-driftwood-carving-lowpoly:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-panels-driftwood-carving-lowpoly",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-panels-message-in-bottle-lowpoly",
+      "name": "mod:flat-island/objects/trash-building-panels-message-in-bottle-lowpoly:name",
+      "emoji": "\ud83d\uddbc",
+      "description": "mod:flat-island/objects/trash-building-panels-message-in-bottle-lowpoly:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-panels-message-in-bottle-lowpoly",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-panels-message-in-bottle-mini",
+      "name": "mod:flat-island/objects/trash-building-panels-message-in-bottle-mini:name",
+      "emoji": "\ud83d\uddbc",
+      "description": "mod:flat-island/objects/trash-building-panels-message-in-bottle-mini:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-panels-message-in-bottle-mini",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-rods-battery-aa",
+      "name": "mod:flat-island/objects/trash-building-rods-battery-aa:name",
+      "emoji": "\ud83d\udd8d",
+      "description": "mod:flat-island/objects/trash-building-rods-battery-aa:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-rods-battery-aa",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-rods-bottle-beer-dusty",
+      "name": "mod:flat-island/objects/trash-building-rods-bottle-beer-dusty:name",
+      "emoji": "\ud83d\udd8d",
+      "description": "mod:flat-island/objects/trash-building-rods-bottle-beer-dusty:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-rods-bottle-beer-dusty",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-rods-bottle-plastic-dirty",
+      "name": "mod:flat-island/objects/trash-building-rods-bottle-plastic-dirty:name",
+      "emoji": "\ud83d\udd8d",
+      "description": "mod:flat-island/objects/trash-building-rods-bottle-plastic-dirty:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-rods-bottle-plastic-dirty",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-rods-bottle-wine",
+      "name": "mod:flat-island/objects/trash-building-rods-bottle-wine:name",
+      "emoji": "\ud83d\udd8d",
+      "description": "mod:flat-island/objects/trash-building-rods-bottle-wine:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-rods-bottle-wine",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-rods-bottle-wine-lowpoly",
+      "name": "mod:flat-island/objects/trash-building-rods-bottle-wine-lowpoly:name",
+      "emoji": "\ud83d\udd8d",
+      "description": "mod:flat-island/objects/trash-building-rods-bottle-wine-lowpoly:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-rods-bottle-wine-lowpoly",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-rods-lighter-basic",
+      "name": "mod:flat-island/objects/trash-building-rods-lighter-basic:name",
+      "emoji": "\ud83d\udd8d",
+      "description": "mod:flat-island/objects/trash-building-rods-lighter-basic:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-rods-lighter-basic",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-rods-toothbrush-a",
+      "name": "mod:flat-island/objects/trash-building-rods-toothbrush-a:name",
+      "emoji": "\ud83d\udd8d",
+      "description": "mod:flat-island/objects/trash-building-rods-toothbrush-a:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-rods-toothbrush-a",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-slabs-ashtray",
+      "name": "mod:flat-island/objects/trash-building-slabs-ashtray:name",
+      "emoji": "\ud83e\udea8",
+      "description": "mod:flat-island/objects/trash-building-slabs-ashtray:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-slabs-ashtray",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-slabs-ashtray-used",
+      "name": "mod:flat-island/objects/trash-building-slabs-ashtray-used:name",
+      "emoji": "\ud83e\udea8",
+      "description": "mod:flat-island/objects/trash-building-slabs-ashtray-used:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-slabs-ashtray-used",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-slabs-can-crushed",
+      "name": "mod:flat-island/objects/trash-building-slabs-can-crushed:name",
+      "emoji": "\ud83e\udea8",
+      "description": "mod:flat-island/objects/trash-building-slabs-can-crushed:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-slabs-can-crushed",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-slabs-can-tin-rusty",
+      "name": "mod:flat-island/objects/trash-building-slabs-can-tin-rusty:name",
+      "emoji": "\ud83e\udea8",
+      "description": "mod:flat-island/objects/trash-building-slabs-can-tin-rusty:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-slabs-can-tin-rusty",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-slabs-driftwood-log",
+      "name": "mod:flat-island/objects/trash-building-slabs-driftwood-log:name",
+      "emoji": "\ud83e\udea8",
+      "description": "mod:flat-island/objects/trash-building-slabs-driftwood-log:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-slabs-driftwood-log",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-slabs-wrapper-candy-a",
+      "name": "mod:flat-island/objects/trash-building-slabs-wrapper-candy-a:name",
+      "emoji": "\ud83e\udea8",
+      "description": "mod:flat-island/objects/trash-building-slabs-wrapper-candy-a:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-slabs-wrapper-candy-a",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-slabs-wrapper-chamomile",
+      "name": "mod:flat-island/objects/trash-building-slabs-wrapper-chamomile:name",
+      "emoji": "\ud83e\udea8",
+      "description": "mod:flat-island/objects/trash-building-slabs-wrapper-chamomile:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-slabs-wrapper-chamomile",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-slabs-wrapper-chocolate",
+      "name": "mod:flat-island/objects/trash-building-slabs-wrapper-chocolate:name",
+      "emoji": "\ud83e\udea8",
+      "description": "mod:flat-island/objects/trash-building-slabs-wrapper-chocolate:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-slabs-wrapper-chocolate",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-tunnel-chips-tube-open",
+      "name": "mod:flat-island/objects/trash-building-tunnel-chips-tube-open:name",
+      "emoji": "\ud83d\udd73",
+      "description": "mod:flat-island/objects/trash-building-tunnel-chips-tube-open:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-tunnel-chips-tube-open",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-walls-chip-bag-lowpoly",
+      "name": "mod:flat-island/objects/trash-building-walls-chip-bag-lowpoly:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-walls-chip-bag-lowpoly:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-walls-chip-bag-lowpoly",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-walls-shoe-worn-leather",
+      "name": "mod:flat-island/objects/trash-building-walls-shoe-worn-leather:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-walls-shoe-worn-leather:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-walls-shoe-worn-leather",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-walls-tire-dirt-old",
+      "name": "mod:flat-island/objects/trash-building-walls-tire-dirt-old:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-walls-tire-dirt-old:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-walls-tire-dirt-old",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-walls-tire-old-dirty",
+      "name": "mod:flat-island/objects/trash-building-walls-tire-old-dirty:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-walls-tire-old-dirty:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-walls-tire-old-dirty",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    },
+    {
+      "id": "trash-building-walls-tire-old-rusty",
+      "name": "mod:flat-island/objects/trash-building-walls-tire-old-rusty:name",
+      "emoji": "\ud83e\uddf1",
+      "description": "mod:flat-island/objects/trash-building-walls-tire-old-rusty:description",
+      "category": "decoration",
+      "modelId": "mod:flat-island/trash-building-walls-tire-old-rusty",
+      "isPlaceable": true,
+      "spawnableRooms": ["mod:flat-island/island-cove"],
+      "colliderSize": [1, 1, 1],
+      "colliderOffset": [0, 0.5, 0]
+    }
+  ]
+}

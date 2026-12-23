@@ -1,0 +1,125 @@
+{
+  "mod": {
+    "snail-market/objects": {
+      "market_stall": {
+        "name": "Kraam van de Slakkenmarkt",
+        "description": "Het kraampje van Selma. Het staat hier maar één dag per week."
+      },
+      "snail_vendor": {
+        "name": "Selma de Zeeslak",
+        "description": "Een trage slak met snelle koopjes."
+      }
+    },
+    "snail-market/market": {
+      "title": "Selma's Slakkenmarkt",
+      "subtitle": "Zeldzame spullen, van alles maar een paar. Alleen vandaag!",
+      "limited": "Beperkt",
+      "yours": "Van jou",
+      "bought": "{{emoji}} Ik heb de {{name}}! Wat een vondst!",
+      "missedIt": "O nee, uitverkocht! Volgende week ben ik sneller.",
+      "tabs": {
+        "treat": "Lekkers",
+        "keepsake": "Aandenkens",
+        "finery": "Schelpversiering"
+      },
+      "stats": {
+        "happiness": "Geluk",
+        "calm": "Stress",
+        "meal": "Volle buik",
+        "daily": "Geluk per dag",
+        "exclusive": "Alleen hier"
+      },
+      "selma": {
+        "name": "Selma",
+        "role": "Reizende zeeslak",
+        "greeting": "Ooh, een klant! Ik heb de hele week gekropen om hier te komen. Kijk maar rond, maar wacht niet te lang. Slakken zijn traag, maar mijn spullen gaan snel!"
+      },
+      "note": {
+        "left0": "Je hebt vandaag al 2 dingen gekocht. Kom volgende week terug!",
+        "left1": "Je kunt vandaag nog 1 ding kopen.",
+        "left2": "Je kunt vandaag 2 dingen kopen."
+      },
+      "refusals": {
+        "closed": "Dicht",
+        "soldOut": "Uitverkocht",
+        "limit": "Limiet van vandaag bereikt",
+        "alreadyOwned": "Heb je al",
+        "noShell": "Alleen op een eigen schelp",
+        "noKelp": "Niet genoeg kelp",
+        "alreadyWorn": "Zit al op je schelp",
+        "notPossessed": "Word eerst een krabbie"
+      },
+      "goods": {
+        "kelpTruffle": {
+          "name": "Kelptruffel",
+          "description": "Een zeldzame truffel uit de diepzee. Eén hap en je buik is vol."
+        },
+        "pearlTonic": {
+          "name": "Parelsap",
+          "description": "Een rustgevend drankje met een parelglans. Zorgen drijven weg."
+        },
+        "tidepoolSorbet": {
+          "name": "Getijdepoelsorbet",
+          "description": "IJskoud en zoet. Je krabbie moet even stilstaan om ervan te genieten."
+        },
+        "glowJellyCandy": {
+          "name": "Gloeikwalsnoepje",
+          "description": "Het gloeit in je schaar en maakt je blij."
+        },
+        "snailShellCharm": {
+          "name": "Slakkenhuisbedeltje",
+          "description": "Een klein gelukshangertje van Selma's eigen familie. Elke dag een beetje blijer."
+        },
+        "messageBottle": {
+          "name": "Flessenpost",
+          "description": "Een briefje van een eiland ver weg. Elke keer lezen maakt de dag mooier."
+        },
+        "tinyLighthouse": {
+          "name": "Mini-vuurtoren",
+          "description": "Hij verlicht je huis. Een zeldzaam stukje dat elke dag blij maakt."
+        },
+        "starfishPostcard": {
+          "name": "Zeesteransichtkaart",
+          "description": "Groetjes van het rif! Een kleine herinnering met een dagelijkse glimlach."
+        },
+        "moonpearlGlaze": {
+          "name": "Maanparelglazuur",
+          "description": "Een zachte gloed van maanlicht met kleine feeënlichtjes op je schelp."
+        },
+        "coralCrown": {
+          "name": "Koraalkroon",
+          "description": "Een kroon van rood koraal met gouden glinsters. Heel chic!"
+        },
+        "auroraVarnish": {
+          "name": "Noorderlichtlak",
+          "description": "Noorderlicht op je schelp, met een regenbooggloed."
+        },
+        "snailSilkRibbon": {
+          "name": "Slakkenzijden strik",
+          "description": "Een glanzend roze strikje, door Selma zelf gesponnen."
+        }
+      },
+      "admin": {
+        "jump": "⏩ Spring naar de volgende markt (dag {{day}}, 00:00)"
+      }
+    },
+    "snail-market/decorations": {
+      "moonpearl-glaze": {
+        "name": "Maanparelglazuur",
+        "description": "Gekocht op Selma's Slakkenmarkt. Alleen daar te koop."
+      },
+      "coral-crown": {
+        "name": "Koraalkroon",
+        "description": "Gekocht op Selma's Slakkenmarkt. Alleen daar te koop."
+      },
+      "aurora-varnish": {
+        "name": "Noorderlichtlak",
+        "description": "Gekocht op Selma's Slakkenmarkt. Alleen daar te koop."
+      },
+      "snail-silk-ribbon": {
+        "name": "Slakkenzijden strik",
+        "description": "Gekocht op Selma's Slakkenmarkt. Alleen daar te koop."
+      }
+    }
+  }
+}

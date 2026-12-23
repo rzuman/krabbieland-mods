@@ -1,0 +1,55 @@
+{
+  "mod": {
+    "king-donald-crab/objects": {
+      "sandcastle": {
+        "name": "Giant Sandcastle",
+        "description": "An enormous sandcastle up in the mountains!"
+      },
+      "goldengate": {
+        "name": "Golden Gate",
+        "description": "A fancy gold-plated iron gate"
+      },
+      "smartphone": {
+        "name": "InstaCrab",
+        "description": "A tossed-away phone still showing a fake-news InstaCrab post"
+      }
+    },
+    "king-donald-crab/instacrab": {
+      "posts": {
+        "donald97": {
+          "caption": "👑 You have spoken. You have chosen. Together we make Krabbieland GREAT again! 97% of crabbies back ME for landlord-in-chief. HISTORIC!"
+        },
+        "omaTea": {
+          "caption": "A quiet morning with shell-tea and the tide. The young crabbies are rushing, always rushing. Some shells fit only after you stop chasing them. 🐚"
+        },
+        "rentalCrisis": {
+          "caption": "BREAKING: Rents are perfectly affordable, say landlords. Homelessness 'a personal choice'. Now is the BEST time to invest in a third shell."
+        },
+        "hubertJanVault": {
+          "caption": "Just counted the vault again. Still mine. Crying crabbies at the door — please use the side entrance, I'm working. 💰"
+        },
+        "seagullConspiracy": {
+          "caption": "WAKE UP KRABBIELAND. The seagulls aren't 'natural predators'. Look at the patterns. Look at the TIMING. They were paid. By WHOM? Comment your theories. 👁️"
+        }
+      }
+    },
+    "king-donald-crab/quests": {
+      "premiumSandEmpire": {
+        "title": "Marco's Premium Sand",
+        "description": "Marco has a business idea. It's... sand. But EXPENSIVE sand.",
+        "objectives": {
+          "step1": "Hear Marco's pitch at the store",
+          "step2": "Scout a sandcastle for the perfect sample",
+          "step3": "Head back for the grand opening"
+        },
+        "dialog": {
+          "step1": "Welcome, welcome! You're looking at the future CEO of Marco's Premium Sand™! I know what you're thinking — 'it's just sand.' WRONG. This is hand-picked, moonlight-dried, ARTISANAL sand. Just grab me some samples!",
+          "step2page1": "AH-HA! A sandcastle in the wild! Look at that texture. Look at that GRAIN. This is not amateur beach sand — someone with TASTE built this.",
+          "step2page2": "See how it holds its shape? That's structural integrity. That's ARCHITECTURE. Nobody has to know I scooped it off a random castle — we'll call it 'Master Builder Grade.'",
+          "step2page3": "Sample bagged! I already know the marketing line: 'Curated from the finest coastal monuments.' Which is technically true. Back to the store — the empire awaits!",
+          "step3": "BEHOLD! Marco's Premium Sand™ is OPEN! We've got 'Sunset Gold' from the west, 'Mystic Grey' from the cave, and my bestseller — 'Regular Sand But In A Fancy Pile' from right here. A crabbie asked if it's organic. I said yes. Is it? WHO KNOWS. Magic of marketing!"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "decorations": [
+    {
+      "id": "moonpearl-glaze",
+      "emoji": "🌙",
+      "tier": "luxury",
+      "category": "paint",
+      "happinessBoost": 8,
+      "inequalityEffect": 2,
+      "visualEffect": {
+        "color": "#cfe8ff",
+        "glowIntensity": 0.35,
+        "particleEffect": "fairy"
+      }
+    },
+    {
+      "id": "coral-crown",
+      "emoji": "👑",
+      "tier": "premium",
+      "category": "jewelry",
+      "happinessBoost": 10,
+      "inequalityEffect": 4,
+      "visualEffect": {
+        "color": "#ff7f6e",
+        "glowIntensity": 0.2,
+        "particleEffect": "royal"
+      }
+    },
+    {
+      "id": "aurora-varnish",
+      "emoji": "🌈",
+      "tier": "luxury",
+      "category": "paint",
+      "happinessBoost": 9,
+      "inequalityEffect": 3,
+      "visualEffect": {
+        "color": "#9be7c4",
+        "glowIntensity": 0.3,
+        "particleEffect": "rainbow"
+      }
+    },
+    {
+      "id": "snail-silk-ribbon",
+      "emoji": "🎀",
+      "tier": "standard",
+      "category": "accessory",
+      "happinessBoost": 6,
+      "inequalityEffect": 1,
+      "visualEffect": {
+        "color": "#f5c2e7",
+        "glowIntensity": 0.1,
+        "particleEffect": "sparkle"
+      }
+    }
+  ]
+}

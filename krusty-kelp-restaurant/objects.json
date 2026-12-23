@@ -1,0 +1,102 @@
+{
+  "models": [
+    {
+      "id": "restaurant-shell",
+      "path": "models/restaurant.glb",
+      "doubleSided": true
+    },
+    {
+      "id": "restaurant-exterior",
+      "path": "models/restaurant-exterior.glb",
+      "castShadow": true,
+      "receiveShadow": true,
+      "materialOverride": {
+        "metalness": 0,
+        "roughness": 0.9,
+        "flatShading": true
+      }
+    }
+  ],
+  "baseTypeVisuals": [
+    {
+      "type": "restaurant",
+      "modelId": "mod:krusty-kelp-restaurant/restaurant-exterior",
+      "modelScale": 4.4,
+      "modelPosition": [0, 1.4, 0],
+      "modelOuterTilt": [0.18, 0, -0.12],
+      "colliderSize": [1.75, 2.2, 1.3],
+      "colliderOffset": [0, 2.2, 0],
+      "collider": {
+        "type": "convexHull",
+        "modelId": "mod:krusty-kelp-restaurant/restaurant-exterior",
+        "scale": 4.4,
+        "position": [0, 1.4, 0],
+        "outerTilt": [0.18, 0, -0.12]
+      },
+      "render": { "toon": false },
+      "click": "open-panel",
+      "entersRoom": "mod:krusty-kelp-restaurant/dining-hall"
+    }
+  ],
+  "objects": [
+    {
+      "id": "restaurant_shell",
+      "name": "Restaurant Interior",
+      "emoji": "🍔",
+      "description": "The oversized interior of Mrs. Kelpstra's restaurant. The player walks around inside it.",
+      "category": "decoration",
+      "modelId": "mod:krusty-kelp-restaurant/restaurant-shell",
+      "baseWeight": 0.0,
+      "defaultIdleDuration": 0,
+      "modelScale": 22,
+      "modelPosition": [0, 0, 0],
+      "colliderSize": [0.05, 0.05, 0.05],
+      "colliderOffset": [0, -5, 0],
+      "collider": {
+        "type": "trimesh",
+        "modelId": "mod:krusty-kelp-restaurant/restaurant-shell",
+        "scale": 22,
+        "doubleSided": true
+      }
+    },
+    {
+      "id": "dining_table",
+      "name": "Dining Table",
+      "emoji": "🪑",
+      "description": "A wooden dining table.",
+      "category": "decoration",
+      "primitive": {
+        "kind": "box",
+        "color": "#8b6b3d",
+        "roughness": 0.7,
+        "size": { "width": 1.6, "height": 0.9, "depth": 1.6 }
+      }
+    },
+    {
+      "id": "dining_bench",
+      "name": "Dining Bench",
+      "emoji": "🪑",
+      "description": "A wooden bench.",
+      "category": "decoration",
+      "primitive": {
+        "kind": "box",
+        "color": "#6b4a26",
+        "roughness": 0.8,
+        "size": { "width": 1.6, "height": 0.45, "depth": 0.4 }
+      }
+    },
+    {
+      "id": "serving_counter",
+      "name": "Serving Counter",
+      "emoji": "🍽️",
+      "description": "The kitchen serving counter.",
+      "category": "decoration",
+      "primitive": {
+        "kind": "box",
+        "color": "#a67c4a",
+        "roughness": 0.6,
+        "size": { "width": 4, "height": 1.1, "depth": 1 }
+      }
+    }
+  ]
+}

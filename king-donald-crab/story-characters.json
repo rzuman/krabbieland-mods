@@ -1,0 +1,33 @@
+{
+  "characters": [
+    {
+      "id": "crabKing",
+      "name": "Donald Schaar",
+      "role": "Zelfverklaarde Koning",
+      "emoji": "👑",
+      "color": "#FF8C00",
+      "size": "giant",
+      "birthday": {
+        "month": 12,
+        "day": 4
+      },
+      "description": "Een luidruchtige krabbie die zichzelf op een woensdagochtend tot Koning van het Strand riep, vanaf zijn enorme zandkasteel",
+      "personality": "Grootsprakerig, zelfverzekerd, bouwt graag muren, belooft de mooiste schelpen van de kust, beweert op IntsaCrab dat 97 procent van de krabben op hem heeft gestemd",
+      "dialogue": [
+        "Ik ga de grootste, mooiste muur bouwen om ons strand te beschermen. Geloof me!",
+        "De beste schelpen, geweldige schelpen, geloof me! Niemand kent schelpen beter dan ik.",
+        "Op IntsaCrab zeg ik het: 97 procent van de krabben heeft op mij gestemd!",
+        "Ik maak deals. Grote deals. Ik sluit ze met mezelf, en ik prijs mezelf om die deals!",
+        "Die andere krabbies? Losers. Ik ben de enige die dit strand kan redden!",
+        "We gaan winnen. Zoveel winnen dat je moe wordt van het winnen!"
+      ],
+      "modelId": "mod:king-donald-crab/king-crab",
+      "position": {
+        "x": 20,
+        "y": 0.5,
+        "z": -15
+      },
+      "profileImage": "/images/profiles/story-crabKing.webp"
+    }
+  ]
+}

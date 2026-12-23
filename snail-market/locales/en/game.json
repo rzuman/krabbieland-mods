@@ -1,0 +1,125 @@
+{
+  "mod": {
+    "snail-market/objects": {
+      "market_stall": {
+        "name": "Snail Market Stall",
+        "description": "Selma's little stall. It is only here one day a week."
+      },
+      "snail_vendor": {
+        "name": "Selma the Sea Snail",
+        "description": "A slow snail with fast deals."
+      }
+    },
+    "snail-market/market": {
+      "title": "Selma's Snail Market",
+      "subtitle": "Rare goods, only a few of each. Today only!",
+      "limited": "Limited",
+      "yours": "Yours",
+      "bought": "{{emoji}} I got the {{name}}! What a find!",
+      "missedIt": "Oh no, sold out! Next week I'll be faster.",
+      "tabs": {
+        "treat": "Treats",
+        "keepsake": "Keepsakes",
+        "finery": "Shell finery"
+      },
+      "stats": {
+        "happiness": "Happiness",
+        "calm": "Stress",
+        "meal": "Full belly",
+        "daily": "Happiness per day",
+        "exclusive": "Only here"
+      },
+      "selma": {
+        "name": "Selma",
+        "role": "Travelling sea snail",
+        "greeting": "Ooh, a customer! I crawled all week to get here. Take a look, but don't wait too long. Snails are slow, but my goods sell fast!"
+      },
+      "note": {
+        "left0": "You've had your 2 buys for today. Come back next week!",
+        "left1": "You can buy 1 more thing today.",
+        "left2": "You can buy 2 things today."
+      },
+      "refusals": {
+        "closed": "Closed",
+        "soldOut": "Sold out",
+        "limit": "Today's limit reached",
+        "alreadyOwned": "Already yours",
+        "noShell": "Needs a shell you own",
+        "noKelp": "Not enough kelp",
+        "alreadyWorn": "Already on your shell",
+        "notPossessed": "Become a crabbie first"
+      },
+      "goods": {
+        "kelpTruffle": {
+          "name": "Kelp Truffle",
+          "description": "A rare deep-sea truffle. One bite and your belly is full."
+        },
+        "pearlTonic": {
+          "name": "Pearl Tonic",
+          "description": "A calming drink with a pearly shine. Worries float away."
+        },
+        "tidepoolSorbet": {
+          "name": "Tidepool Sorbet",
+          "description": "Ice-cold and sweet. Your crabbie has to stop and enjoy it."
+        },
+        "glowJellyCandy": {
+          "name": "Glow Jelly Candy",
+          "description": "It glows in your claw and makes you smile."
+        },
+        "snailShellCharm": {
+          "name": "Snail Shell Charm",
+          "description": "A tiny lucky charm from Selma's own family. Brings a little joy every day."
+        },
+        "messageBottle": {
+          "name": "Message in a Bottle",
+          "description": "A note from a faraway island. Reading it again makes every day nicer."
+        },
+        "tinyLighthouse": {
+          "name": "Tiny Lighthouse",
+          "description": "It lights up the home. A rare piece that brings joy every day."
+        },
+        "starfishPostcard": {
+          "name": "Starfish Postcard",
+          "description": "Greetings from the reef! A small memory with a daily smile."
+        },
+        "moonpearlGlaze": {
+          "name": "Moonpearl Glaze",
+          "description": "A soft moonlight glow with tiny fairy lights on your shell."
+        },
+        "coralCrown": {
+          "name": "Coral Crown",
+          "description": "A crown of red coral with golden sparkles. Very fancy!"
+        },
+        "auroraVarnish": {
+          "name": "Aurora Varnish",
+          "description": "Northern lights on your shell, with a rainbow shimmer."
+        },
+        "snailSilkRibbon": {
+          "name": "Snail Silk Ribbon",
+          "description": "A shiny pink ribbon, spun by Selma herself."
+        }
+      },
+      "admin": {
+        "jump": "⏩ Jump to the next market (day {{day}}, 00:00)"
+      }
+    },
+    "snail-market/decorations": {
+      "moonpearl-glaze": {
+        "name": "Moonpearl Glaze",
+        "description": "Bought at Selma's Snail Market. Only for sale there."
+      },
+      "coral-crown": {
+        "name": "Coral Crown",
+        "description": "Bought at Selma's Snail Market. Only for sale there."
+      },
+      "aurora-varnish": {
+        "name": "Aurora Varnish",
+        "description": "Bought at Selma's Snail Market. Only for sale there."
+      },
+      "snail-silk-ribbon": {
+        "name": "Snail Silk Ribbon",
+        "description": "Bought at Selma's Snail Market. Only for sale there."
+      }
+    }
+  }
+}

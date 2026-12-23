@@ -1,0 +1,33 @@
+{
+  "instances": [
+    {
+      "id": "crystaltower-1",
+      "type": "crystaltower",
+      "position": { "x": 8, "y": 0.5, "z": 8 }
+    },
+    {
+      "id": "crystalcluster_pearl-1",
+      "type": "crystalcluster_pearl",
+      "position": { "x": 6.2, "y": 0.5, "z": 7 },
+      "rotation": 0.4
+    },
+    {
+      "id": "crystalcluster_stress-1",
+      "type": "crystalcluster_stress",
+      "position": { "x": 7, "y": 0.5, "z": 9.8 },
+      "rotation": 1.7
+    },
+    {
+      "id": "crystalcluster_hope-1",
+      "type": "crystalcluster_hope",
+      "position": { "x": 9.8, "y": 0.5, "z": 9 },
+      "rotation": -0.6
+    },
+    {
+      "id": "crystalcluster_wish-1",
+      "type": "crystalcluster_wish",
+      "position": { "x": 9, "y": 0.5, "z": 6.2 },
+      "rotation": 2.5
+    }
+  ]
+}
