@@ -6,7 +6,7 @@ import {
   validateQuestList,
 } from '@server/game/controllers/mods/parsers/quest-validators'
 import type { ModLocales } from '#types/system/mods/mods'
-import { renderQuestJson } from '../../../../../scripts/mods/quest-json'
+import { renderQuestJson } from '../../scripts/quest-json'
 import questSource from '../quests'
 
 describe('king-donald-crab quests', () => {

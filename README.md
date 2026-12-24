@@ -20,7 +20,7 @@ versioned `krab.*` host API.
 **Companion docs in this folder:**
 
 - **Scripting guide** — the Lua sandbox, `krab.*` host
-  API, event surface, static-analysis toolchain (`bun run mod:lint`).
+  API, event surface, static-analysis toolchain (`bun run lint`).
 - **Rooms guide** — mod-declared rooms (interior scenes
   reachable via portal objects, own worker + savefiles).
 
@@ -93,8 +93,8 @@ Quests are written in TypeScript and shipped as JSON.
   export typed `ModQuestFile` (see `types/system/mods/mods.ts`), so the
   compiler checks enum values, required fields, unknown fields and locale-key
   format. `server/mods/*/quests.ts` is in the typecheck.
-- `bun run mods:quests` writes `quests.json` next to it. Commit both. The test
-  suite fails when the JSON is out of date, and `bun run mods:quests:check`
+- `bun run quests` writes `quests.json` next to it. Commit both. The test
+  suite fails when the JSON is out of date, and `bun run quests:check`
   checks it on its own.
 - The server reads only the JSON. It re-checks every entry on load, because the
   JSON can be edited by hand. A bad entry is dropped with a warning; the other
@@ -129,9 +129,16 @@ chain, not as its only route.
 game guide's Characters page. Each entry needs `id`, `name`, `section` (a
 story section such as `storyNpc`) and `order`. It can also have `role`,
 `body` (paragraphs), `modelId`, `profileImage` (a mod-relative `.webp`) and
-`nickname`, `age`, `crabType`. A base character id is never replaced. Lua
-can set the same kind of entries with `krab.guide.setCharacters`, see
-SCRIPTING.md.
+`nickname`, `age`, `crabType`. A base character id is never replaced. Scripts
+cannot add guide entries: the guide is fixed when the mod loads.
+
+Every entry in the mod's `story-characters.json` is also added to the guide
+automatically, so story crabs need no guide entry. The loader builds it from the
+story sheet: `name`, `role`, `modelId` and `profileImage` carry over, and
+`description` and `personality` become the body. The section is `storyNpc`, and
+`order` follows the file order. A `guide-characters.json` entry with the same id
+takes precedence. A story `profileImage` must be a mod-relative `.webp` to show
+in the guide; an absolute path such as `/images/…` is dropped.
 
 ### Object picture and overlay
 

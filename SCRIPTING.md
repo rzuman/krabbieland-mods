@@ -77,7 +77,7 @@ feedback while writing scripts.
 
 | File                                                                                                                         | Role                                                                                                                                                                                                                                                                                                  | Run by                                                |
 | ---------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- |
-| Mod lint script                                                                                                               | **Canonical** — walks the Lua AST via `luaparse`. Enforces (a) sandbox global allowlist and (b) positive `krab.*` field/method allowlist.                                                                                                                                                             | `bun run mod:lint` in CI (CI workflow) |
+| Mod lint script                                                                                                               | **Canonical** — walks the Lua AST via `luaparse`. Enforces (a) sandbox global allowlist and (b) positive `krab.*` field/method allowlist.                                                                                                                                                             | `bun run lint` in CI (CI workflow) |
 | `krab` declarations (canonical); copied into each mod folder on server boot | LuaCATS type annotations for `lua-language-server`. Powers VS Code autocomplete + type-checking — opening a mod folder in VS Code with the Lua extension picks up the copy automatically, no workspace config needed. The repo-root Lua language-server config points at the canonical for editing this repo directly. | Editor LSP if the author installs it                  |
 | Luacheck config                                                                                                              | Optional editor-side companion for authors running `luacheck` locally.                                                                                                                                                                                                                                | Editor / local CLI                                    |
 
@@ -318,16 +318,11 @@ server keeps the ballots, the vote's state and what a passed policy does.
 
 ### Game guide characters
 
-`krab.guide.setCharacters(list)` adds characters to the game guide's
-Characters page. Each entry has the same fields as `guide-characters.json`
-(see `KrabGuideCharacter` in `krab.d.lua`). The list replaces this room's
-entries for the mod, so send the whole list after each change. The entries
-stay on the guide after the room closes until another room or the same room
-sets a new list. A base character with the same id is never replaced.
+The guide's Characters page is filled from the mod's files when it loads,
+not from scripts. Scripts have no guide API. See the mods README, _Game guide
+characters_, for `guide-characters.json` and `story-characters.json`.
 
-A mod can also ship `guide-characters.json` (`{ "characters": [...] }`).
-Those entries are on the guide whether or not a room is running. A mod that
-is off in a room still shows its file entries; this is a known gap.
+A mod that is off in a room still shows its file entries; this is a known gap.
 
 ### Players
 
@@ -372,7 +367,7 @@ Also unavailable: `_G`, `_ENV`, `rawget`, `rawset`, `getfenv`,
 `setfenv`, `collectgarbage`, `newproxy`, other mods' storage, direct
 socket emit, writes to base savefiles.
 
-`bun run mod:lint` fails any script that reaches for the stripped
+`bun run lint` fails any script that reaches for the stripped
 names, so authors see the error at author-time rather than as a silent
 nil at runtime.
 
@@ -523,7 +518,7 @@ end)
 
 1. **Boot** — `bun run server:dev` boots with the demo mod; log shows
    `[Lua example-crystal-tower] Loaded N script(s) into runtime`.
-2. **Sandbox is real** — `bun run mod:lint` rejects `io.open` /
+2. **Sandbox is real** — `bun run lint` rejects `io.open` /
    `os.getenv` / `require("fs")` / `debug.getinfo`. The runtime also
    strips them at VM boot as a second layer.
 3. **Event dispatch** — enter the crystal cavern; toast appears with

@@ -48,7 +48,7 @@ characters, jobs, quests, rewards and click actions.
 reaches the game without a compile error.
 
 **Enforced by:** the manifest validator and the locale-key check.
-**Status:** `to build`. Reject any other JSON in `mod:lint`.
+**Status:** `to build`. Reject any other JSON in `lint`.
 
 ### 2. Content is typed TypeScript, checked by the compiler
 
@@ -64,7 +64,7 @@ shared enums (`GameObjectType`, `QuestCategory`, `QuestObjectiveType`,
   cannot break the game.
 
 **Enforced by:** the TypeScript compiler (typecheck covers the mods folder), the
-freshness check (`mods:quests:check`), and the loader's validator.
+freshness check (`quests:check`), and the loader's validator.
 **Status:** `enforced` for quests. `to build` for every other content type.
 
 ### 3. Behaviour is Lua, and only Lua
@@ -76,7 +76,7 @@ only where the effect vocabulary already covers the case.
 Data says what exists. Lua says what happens. TypeScript content never runs game
 logic at load time.
 
-**Enforced by:** the Lua static analysis (`mod:lint`) and the host-API allowlist.
+**Enforced by:** the Lua static analysis (`lint`) and the host-API allowlist.
 **Status:** `enforced`.
 
 ### 4. Every reference is checked at build time
@@ -89,7 +89,7 @@ an object type, a quest id, a locale key, a sound id, a character id.
 - The loader still drops a bad item on load, so the game keeps running. The
   author's build fails first, so the bad item never ships.
 
-**Enforced by:** `mod:lint --strict`.
+**Enforced by:** `lint:strict`.
 **Status:** `to build` for asset and id checks. The strict mode must fail on any warning.
 
 ### 5. Player-facing text is a locale key, in every language
@@ -397,7 +397,7 @@ A mod is ready when all of these pass:
 
 1. The repository's typecheck and lint pass with the mod in the tree.
 2. The generated-file freshness checks pass.
-3. `mod:lint --strict` passes with no warnings.
+3. `lint:strict` passes with no warnings.
 4. The mod's tests pass.
 5. Every locale key resolves in `en` and `nl`.
 6. Every asset has a provenance record (rule 18), and every AI model used has a declaration (rule 22).

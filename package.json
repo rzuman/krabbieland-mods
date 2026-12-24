@@ -1,0 +1,19 @@
+{
+  "name": "krabbieland-mods",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Krabbieland mod content: manifests, Lua scripts, quests and the tooling that checks them",
+  "scripts": {
+    "lint": "bun scripts/lint-mods.ts",
+    "lint:strict": "bun scripts/lint-mods.ts --strict",
+    "quests": "bun scripts/build-quests.ts",
+    "quests:check": "bun scripts/build-quests.ts --check",
+    "build": "bun run quests",
+    "check": "bun run quests:check && bun run lint"
+  },
+  "devDependencies": {
+    "@types/luaparse": "0.2.13",
+    "luaparse": "0.3.1"
+  }
+}

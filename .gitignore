@@ -1,3 +1,7 @@
 # Generated per mod at server start (krab.d.lua copies); not source.
+# Canonical declarations live in the game repo at
+# server/src/game/controllers/mods/scripting/krab.d.lua; the game server
+# writes a fresh copy into each mod on boot (syncKrabDluaToMods). Do not
+# commit the copies, they would drift.
 */krab.d.lua
 node_modules/
